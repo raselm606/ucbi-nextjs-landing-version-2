@@ -639,6 +639,7 @@
   background: #f7f9fb;
   box-shadow: 0 5px 16px rgba(16, 36, 61, .035);
 }
+.metric_pill:last-child { border-color: #c8e5eb; box-shadow: 0 5px 16px rgba(16, 36, 61, .035), inset 0 0 0 1px rgba(24, 155, 183, .06); }
 .metric_pill::before, .metric_pill::after { display: none; }
 .metric_pill:last-child { padding-right: 16px; }
 .metric_label { display: block; color: #77879a; font-size: 9px; letter-spacing: .8px; line-height: 1.45; }
@@ -678,4 +679,9 @@
   .etf_table { min-width: 640px; }
   .etf_table th, .etf_table td { padding: 11px 10px; }
   .bottom_card { padding: 14px; }
+}
+
+.metric_group > .metric_pill {
+  border: 1px solid #e0e7ed;
+  box-shadow: 0 5px 16px rgba(16, 36, 61, .035);
 }

@@ -6,3 +6,9 @@
   font-weight: 500 !important;
   line-height: 1.2;
 }
+
+.etfPage :global(#about h2) {
+  font-size: 22px !important;
+  font-weight: 600 !important;
+  line-height: 1.25;
+}

@@ -1,6 +1,7 @@
 import EtfCorporateNavbar from "@/components/corporate_etf/EtfCorporateNavbar";
 import EtfHeroSection from "@/components/corporate_etf/EtfHeroSection";
 import EtfPartnersCP from "@/components/corporate_etf/EtfPartnersCP";
+import EtfCorporateFeatures from "@/components/corporate_etf/EtfCorporateFeatures";
 import EtfOurApproach from "@/components/corporate_etf/EtfOurApproach";
 import CryptoEtfDataProvider from "@/components/sections/CryptoEtfDataProvider";
 import EtfFlow_etf from "@/components/corporate_etf/EtfFlow_etf";
@@ -45,6 +46,7 @@ const EtfPage = () => {
       <div className={typography.etfPage}>
       <EtfHeroSection />  
       <EtfPartnersCP />
+      <EtfCorporateFeatures />
       <EtfOurApproach />
       <EtfSectionChooser />
       <CryptoEtfDataProvider>

@@ -71,6 +71,15 @@ export default function EtfCorporateFooter() {
           <a target="_blank" href="https://x.com/UCBI_Group" aria-label="X"><FaXTwitter /></a>
           <a target="_blank" href="https://www.youtube.com/@UCBI_Banking" aria-label="YouTube"><FaYoutube /></a> 
         </div>
+        <a
+          className={styles.leiBadge}
+          href="https://lei-europa.eu/company-search/?search=ucbi&country_code=gb&company_id=65710332&company_hash=7f66738f5617a957330418c2954be21a"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="View UCBI on LEI Europa (opens in a new tab)"
+        >
+          <Image src="/lei.jpeg" width={224} height={100} alt="LEI Europa company registration" />
+        </a>
       </div>
       {groups.map((group) => <nav className={styles.linkGroup} key={group.title} aria-label={group.title}>
         <h2>{group.title}</h2>

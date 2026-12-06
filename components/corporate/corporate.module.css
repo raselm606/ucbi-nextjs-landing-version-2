@@ -67,7 +67,7 @@
 .approachGrid { max-width:1440px; margin:auto; padding:34px 28px 42px 88px; display:grid; grid-template-columns:2.05fr repeat(3,1fr); }
 .approachIntro { padding-right:38px; }
 .approachIntro .eyebrow { color:#53657a; margin-bottom:13px; }
-.approachTitle { max-width:570px; margin:0 0 8px; color:#10243d; font-size:22px; line-height:1.25; font-weight:600; letter-spacing:0; }
+.approachTitle { max-width:570px; margin:0 0 8px; color:#10243d; font-size:22px !important; line-height:1.25; font-weight:600; letter-spacing:0; }
 .approachCopy { max-width:620px; margin:0 0 16px; color:#6a7889; font-size:12px; line-height:1.55; }
 .approachItem { padding:0 32px; border-left:1px solid #d4dbe3; }
 .step { display:flex; align-items:center; gap:12px; margin:0 0 14px; color:#58687a; font-size:12px; }
