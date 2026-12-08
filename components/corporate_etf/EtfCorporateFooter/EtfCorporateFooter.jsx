@@ -8,6 +8,7 @@ import { FiArrowRight } from "react-icons/fi";
 import Logo from "../../../public/images/corporate/logo.png";
 import fr from '../../../public/images/france.png';
 import uk from '../../../public/images/uk.png';
+import OurTeamModal, { openOurTeamModal } from "../../corporate/OurTeamModal/OurTeamModal";
 import navStyles from "../../corporate/corporate.module.css";
 import styles from "./EtfCorporateFooter.module.css";
 
@@ -22,6 +23,7 @@ const groups = [
     { label: "Yahoo Finance", href: "https://finance.yahoo.com/quote/UCBI-USD/", target: "_blank" },
     { label: "Coinmarketcap", href: "https://coinmarketcap.com/currencies/ucbi-banking/", target: "_blank" },
     { label: "Blockchain Explorer", href: "https://bscscan.com/token/0xc888Dca9448D04F045Df801F5369348cDF67fb18#transactions", target: "_blank" },
+    { label: "Our Team", href: "#corporate-team-modal", modal: "team" },
   ] },
   { title: "Contact", offset: 2, links: [
     { label: "Contact@ucbibanking.io", href: "mailto:contact@ucbibanking.io" },
@@ -78,7 +80,7 @@ export default function EtfCorporateFooter() {
           rel="noopener noreferrer"
           aria-label="View UCBI on LEI Europa (opens in a new tab)"
         >
-          <Image src="/lei.jpeg" width={224} height={100} alt="LEI Europa company registration" />
+          <Image src="/lei.png" width={224} height={100} alt="LEI Europa company registration" />
         </a>
       </div>
       {groups.map((group) => <nav className={styles.linkGroup} key={group.title} aria-label={group.title}>
@@ -86,7 +88,7 @@ export default function EtfCorporateFooter() {
         <div className={styles.groupItems}>
           {Array.from({ length: group.offset || 0 }, (_, index) => <span className={styles.menuSpacer} aria-hidden="true" key={`spacer-${index}`} />)}
           {group.links.map(({ label, href, target, modal }) => href
-            ? <a href={href} key={label} target={target} rel={target === "_blank" ? "noopener noreferrer" : undefined} data-bs-toggle={modal ? "modal" : undefined}>{label}</a>
+            ? <a href={href} key={label} target={target} rel={target === "_blank" ? "noopener noreferrer" : undefined} data-bs-toggle={modal === true ? "modal" : undefined} data-bs-target={modal === true ? href : undefined} onClick={modal === "team" ? (event) => { event.preventDefault(); openOurTeamModal(); } : undefined}>{label}</a>
             : <span key={label}>{label}</span>)}
         </div>
       </nav>)}
@@ -120,5 +122,6 @@ export default function EtfCorporateFooter() {
         <div className={`${navStyles.languageMenu} ${styles.footerLanguageMenu}`} aria-label="Languages"><Link href="/corporate" hrefLang="en" lang="en" aria-current="page">EN</Link><Link href="/fr" hrefLang="fr" lang="fr">FR</Link></div>
       </details>
     </div>
+    <OurTeamModal />
   </footer>;
 }
