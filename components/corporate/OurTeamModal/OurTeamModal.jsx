@@ -5,11 +5,12 @@ import { createPortal } from "react-dom";
 import styles from "./OurTeamModal.module.css";
 
 const teamProfiles = [
-  { number: "01", name: "Rachid Wadii", role: "Founder & Chief Executive Officer", email: "Rachid@ucbibanking.io", linkedin: "https://www.linkedin.com/in/wadii-el-rachidi?utm_source=share_via&utm_content=profile&utm_medium=member_android", image: "wadii.jpg" },
-  { number: "02", name: "Rasel Mahmud", role: "Chief Technology Officer", email: "Rasel@ucbibanking.io", linkedin: "https://www.linkedin.com/in/rasel-mahmud-2b104943b?utm_source=share_via&utm_content=profile&utm_medium=member_android", image: "rasel.jpg" },
-  { number: "03", name: "Yaakoub Khalfi", role: "Head of Corporate Development & Investor Relations", email: "Yaakoub@ucbibanking.io", linkedin: "https://www.linkedin.com/in/yaakoub-khalfi-280265302?utm_source=share_via&utm_content=profile&utm_medium=member_android", image: "yaakoub.jpg" },
-  { number: "04", name: "Stephane Frydrych", role: "Head of Market Analysis", email: "Stephane@ucbibanking.io", linkedin: "https://www.linkedin.com/in/frydrych-stephane-172130388?utm_source=share_via&utm_content=profile&utm_medium=member_android", image: "stephan.jpg" },
-  { number: "05", name: "Jeremy Perrier", role: "Head of Trading", email: "Jeremy@ucbibanking.io", linkedin: "https://www.linkedin.com/in/jeremy-perrier-a4258439b?utm_source=share_via&utm_content=profile&utm_medium=member_android", image: "jeremy.jpg" },
+  { name: "Rachid Wadii", role: "Founder & Chief Executive Officer", email: "Rachid@ucbibanking.io", linkedin: "https://www.linkedin.com/in/wadii-el-rachidi?utm_source=share_via&utm_content=profile&utm_medium=member_android", image: "wadii.jpg" },
+  { name: "Rasel Mahmud", role: "Chief Technology Officer", email: "Rasel@ucbibanking.io", linkedin: "https://www.linkedin.com/in/rasel-mahmud-2b104943b?utm_source=share_via&utm_content=profile&utm_medium=member_android", image: "rasel.jpg" },
+  { name: "Yaakoub Khalfi", role: "Head of Corporate Development & Investor Relations", email: "Yaakoub@ucbibanking.io", linkedin: "https://www.linkedin.com/in/yaakoub-khalfi-280265302?utm_source=share_via&utm_content=profile&utm_medium=member_android", image: "yaakoub.jpg" },
+  { name: "Stephane Frydrych", role: "Head of Market Analysis", email: "Stephane@ucbibanking.io", linkedin: "https://www.linkedin.com/in/frydrych-stephane-172130388?utm_source=share_via&utm_content=profile&utm_medium=member_android", image: "stephan.jpg" },
+  { name: "Jeremy Perrier", role: "Head of Trading", email: "Jeremy@ucbibanking.io", linkedin: "https://www.linkedin.com/in/jeremy-perrier-a4258439b?utm_source=share_via&utm_content=profile&utm_medium=member_android", image: "jeremy.jpg" },
+  { name: "Oumalek Lahoucine", role: "Head of Diversification", email: "oumalek@ucbibanking.io", linkedin: "https://www.linkedin.com/in/lahoucine-oumalek-379a69116?utm_source=share_via&utm_content=profile&utm_medium=member_android", image: "oumalek.jpg" },
 ];
 
 export async function openOurTeamModal() {
@@ -46,7 +47,6 @@ export default function OurTeamModal() {
                     <img src={`/images/corporate/teams/${profile.image}`} alt={profile.name} />
                   </div>
                   <div className={styles.profileCopy}>
-                    <p className={styles.number}>{profile.number} <span /></p>
                     <h3>{profile.name}</h3>
                     <p className={styles.role}>{profile.role}</p>
                     <a className={styles.email} href={`mailto:${profile.email}`}>{profile.email}</a>
