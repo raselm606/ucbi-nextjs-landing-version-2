@@ -1,6 +1,9 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
 import Logo from "../../public/images/corporate/logo.png";
+import { openOurTeamModal } from "./OurTeamModal/OurTeamModal";
 import styles from "./corporate.module.css";
 
 const links = [
@@ -10,6 +13,7 @@ const links = [
   { label: "Advisory", href: "https://advisory.ucbibanking.io" },
   { label: "ETF", href: "/etf" },
   { label: "Blog", href: "#blog" },
+  { label: "Governance", href: "#corporate-team-modal", modal: true },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -23,9 +27,10 @@ export default function CorporateNavbar() {
         <ul className={styles.navLinks}>
           {links.map((item, index) => (
   <li key={item.label}>
-    <Link 
-      className={index === 0 ? styles.active : ""} 
+            <Link
+      className={index === 0 ? styles.active : ""}
       href={item.href}
+      onClick={item.modal ? (event) => { event.preventDefault(); openOurTeamModal(); } : undefined}
     >
       {item.label}
     </Link>

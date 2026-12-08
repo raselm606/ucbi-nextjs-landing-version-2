@@ -19,11 +19,10 @@ const groups = [
     { label: "Advisory Services", href: "https://advisory.ucbibanking.io", target: "_blank" },
     { label: "Become a Member", href: "#corporate-membership-modal", modal: true  },
   ] },
-  { title: "Resources", links: [
+  { title: "Resources", offset: 1, links: [
     { label: "Yahoo Finance", href: "https://finance.yahoo.com/quote/UCBI-USD/", target: "_blank" },
     { label: "Coinmarketcap", href: "https://coinmarketcap.com/currencies/ucbi-banking/", target: "_blank" },
     { label: "Blockchain Explorer", href: "https://bscscan.com/token/0xc888Dca9448D04F045Df801F5369348cDF67fb18#transactions", target: "_blank" },
-    { label: "Governance", href: "#corporate-team-modal", modal: "team" },
   ] },
   { title: "Contact", offset: 2, links: [
     { label: "Contact@ucbibanking.io", href: "mailto:contact@ucbibanking.io" },
