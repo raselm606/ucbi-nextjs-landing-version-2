@@ -14,6 +14,19 @@ const formatUsd = (value) => {
 
 const formatBtc = (value) => `${Number(value || 0).toLocaleString('en-US', { maximumFractionDigits: 2 })} BTC`;
 const formatVolume = (usd, btc) => usd != null ? formatUsd(usd) : btc != null ? formatBtc(btc) : '—';
+const exchangeLogoThemes = {
+  coinbase_exchange: { backgroundColor: '#fff', borderColor: '#dbe4ed', boxShadow: '0 1px 4px rgba(25, 83, 145, .14)' },
+  okx: { backgroundColor: '#fff', borderColor: '#dbe4ed', boxShadow: '0 1px 4px rgba(25, 83, 145, .14)' },
+  kraken: { backgroundColor: '#5846e8', borderColor: '#4533c6', boxShadow: '0 1px 4px rgba(69, 51, 198, .28)' },
+  binance: { backgroundColor: '#08090b', borderColor: '#303238', boxShadow: '0 1px 4px rgba(0, 0, 0, .24)' },
+  gate: { backgroundColor: '#fff', borderColor: '#dbe4ed', boxShadow: '0 1px 4px rgba(25, 83, 145, .14)' },
+  gate_io: { backgroundColor: '#fff', borderColor: '#dbe4ed', boxShadow: '0 1px 4px rgba(25, 83, 145, .14)' },
+  bitget: { backgroundColor: '#00e7e7', borderColor: '#00c4c4', boxShadow: '0 1px 4px rgba(0, 160, 160, .25)' },
+  bitstamp: { backgroundColor: '#fff', borderColor: '#dbe4ed', boxShadow: '0 1px 4px rgba(25, 83, 145, .14)' },
+  crypto_com: { backgroundColor: '#071b55', borderColor: '#183573', boxShadow: '0 1px 4px rgba(7, 27, 85, .28)' },
+  bitvavo: { backgroundColor: '#07151e', borderColor: '#263a44', boxShadow: '0 1px 4px rgba(7, 21, 30, .24)' },
+  default: { backgroundColor: '#fff', borderColor: '#dbe4ed', boxShadow: '0 1px 4px rgba(25, 83, 145, .14)' },
+};
 
 const formatUpdated = (date) => {
   if (!date) return 'Waiting for market data';
@@ -135,7 +148,7 @@ export default function EtfExchangeOverview() {
                       <a className={styles.exchange_link} href={exchange.url} target="_blank" rel="noreferrer">
                         <span className={styles.exchange_identity}>
                           {exchange.image ? (
-                            <span className={styles.exchange_logo}>
+                            <span className={styles.exchange_logo} style={exchangeLogoThemes[exchange.id] ?? exchangeLogoThemes.default}>
                               <img src={exchange.image} alt={`${exchange.name} logo`} loading="lazy" />
                             </span>
                           ) : null}

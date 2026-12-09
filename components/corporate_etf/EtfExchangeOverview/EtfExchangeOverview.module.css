@@ -239,29 +239,29 @@
   position: relative;
   overflow: hidden;
   display: inline-grid;
-  width: 36px;
-  height: 36px;
-  flex: 0 0 36px;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
   place-items: center;
-  border: 1px solid #e3eaf0;
-  border-radius: 11px;
-  background: linear-gradient(145deg, #fff, #f7fafc);
-  box-shadow: 0 2px 8px rgba(16, 36, 61, .075), inset 0 1px 0 rgba(255, 255, 255, .9);
-  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: #f5f7fa;
+  box-shadow: 0 1px 4px rgba(25, 83, 145, .14);
+  transition: transform .2s ease;
 }
 
 .exchange_logo img {
   display: block;
   width: 24px;
   height: 24px;
+  border-radius: 5px;
   object-fit: contain;
-  filter: drop-shadow(0 1px 1px rgba(16, 36, 61, .16));
+  filter: none;
 }
 
 .exchange_link:hover .exchange_logo {
   transform: translateY(-1px);
-  border-color: #c9e7ed;
-  box-shadow: 0 5px 12px rgba(17, 154, 184, .12);
+  box-shadow: none;
 }
 
 .external_icon { color: #0cc0df; font-size: 13px; }
@@ -429,7 +429,6 @@
 .exchange_table tbody tr:hover { background: #f7fbfc; }
 .rank_cell { color: #8794a2 !important; }
 .exchange_link:hover { color: #0b91b1; }
-.exchange_logo { border-color: #e3eaf0; background: linear-gradient(145deg, #fff, #f7fafc); box-shadow: 0 2px 8px rgba(16, 36, 61, .075), inset 0 1px 0 rgba(255, 255, 255, .9); }
 .external_icon { color: #119ab8; }
 .volume_cell strong { color: #1d334c; }
 .volume_cell span { color: #188eaa; }

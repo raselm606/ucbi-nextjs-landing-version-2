@@ -36,8 +36,8 @@ export default function OurTeamModal() {
               <div className={styles.introContent}>
                 <p className={styles.eyebrow}>Governance <span /> Leadership</p>
                 <h2 id="corporate-team-title">Executive <em>Leadership</em></h2>
-                <p className={styles.introCopy}>Meet the people guiding UCBI Group Technologies across private equity, treasury, technology and governance.</p>
-                <p className={styles.note}>The people shaping UCBI Group Technologies.</p>
+                <p className={styles.introCopy}>Meet the people guiding UCBI Group Technologies across private equity treasury technology and governance</p>
+                <p className={styles.note}>The people shaping UCBI Group Technologies</p>
               </div>
             </header>
             <div className={styles.profiles}>

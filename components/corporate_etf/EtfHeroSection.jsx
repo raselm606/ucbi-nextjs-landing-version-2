@@ -13,7 +13,7 @@ export default function EtfHeroSection() {
             Track spot Ethereum ETFs and analyse institutional fund <br /> flows alongside clear digital asset market data</p>
           <div className={styles.heroActions}>
             <Link className={styles.primaryButton} href="#etf-flows">Explore ETF Flows <span aria-hidden="true">→</span></Link>
-            <Link className={styles.secondaryButton} href="#top-exchanges">View Live Market <span aria-hidden="true">→</span></Link>
+            <Link className={styles.secondaryButton} href="#top-exchanges">View Live Market</Link>
           </div>
         </div>
         <CorporateMembershipForm />

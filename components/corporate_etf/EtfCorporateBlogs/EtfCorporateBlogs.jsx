@@ -48,7 +48,9 @@ export default function EtfCorporateBlogs({ articles = [] }) {
             {articles.map((article) => (
               <SwiperSlide key={article.guid || article.url} className={styles.slide}>
                 <article className={styles.card}>
-                  {article.image ? <img className={styles.image} src={article.image} alt={article.title} /> : <div className={styles.imagePlaceholder} aria-hidden="true" />}
+                  <div className={styles.imageFrame}>
+                    {article.image ? <img className={styles.image} src={article.image} alt={article.title} /> : <div className={styles.imagePlaceholder} aria-hidden="true" />}
+                  </div>
                   <div className={styles.cardBody}>
                     <p className={styles.meta}>{article.category || "News"}<span />{article.published_date}</p>
                     <h3>{withoutDotsAndCommas(article.title)}</h3>

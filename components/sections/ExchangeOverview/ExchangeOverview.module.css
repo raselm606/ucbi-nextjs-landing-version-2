@@ -237,20 +237,21 @@
 
 .exchange_logo {
   display: inline-grid;
-  width: 30px;
-  height: 30px;
-  flex: 0 0 30px;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
   place-items: center;
-  border: 1px solid rgba(12, 192, 223, 0.42);
-  border-radius: 9px;
-  background: #e8f8fc;
-  box-shadow: 0 0 12px rgba(12, 192, 223, 0.09);
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: #f5f7fa;
+  box-shadow: 0 1px 4px rgba(25, 83, 145, .14);
 }
 
 .exchange_logo img {
   display: block;
-  width: 20px;
-  height: 20px;
+  width: 24px;
+  height: 24px;
+  border-radius: 5px;
   object-fit: contain;
 }
 
