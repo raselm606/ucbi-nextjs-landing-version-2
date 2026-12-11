@@ -10,7 +10,7 @@
 .eyebrow span { width: 1px; height: 13px; background: #8da8ba; }
 .intro h2 { margin: 0 0 12px; color: #f5f8fb; font-size: clamp(30px, 3vw, 42px); font-weight: 400; line-height: 1.03; letter-spacing: -.045em; }
 .intro h2 em { display: block; color: #20b6d5; font-style: normal; }
-.introCopy { max-width: 340px; margin: 0; color: #e0e9f0; font-size: 12px; line-height: 1.55; }
+.introCopy { max-width: 340px; margin: 0; color: #e0e9f0; font-size: 12px; line-height: 1.55; text-align: justify; }
 .note { margin: 14px 0 0; color: #bdcedb; font-size: 10px; line-height: 1.5; letter-spacing: .02em; }
 .profiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-content: stretch; background: rgba(255, 255, 255, .9); }
 .profile { display: flex; flex-direction: column; min-width: 0; padding: 10px 12px 9px; border-left: 1px solid #e1e6ec; border-bottom: 1px solid #e1e6ec; }
