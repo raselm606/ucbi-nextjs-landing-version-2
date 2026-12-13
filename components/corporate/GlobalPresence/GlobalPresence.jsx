@@ -83,12 +83,22 @@ export default function   GlobalPresence() {
       <div className="modal fade" id="corporate-film-modal" ref={modalRef} tabIndex="-1" aria-label="Corporate film video" aria-hidden="true">
         <div className={`modal-dialog modal-dialog-centered modal-xl ${styles.videoDialog}`}>
           <div className={`modal-content ${styles.videoContent}`}>
-            <div className={styles.videoHeader}>
-              <button type="button" className="btn-close" data-bs-dismiss="modal" aria-label="Close video" />
-            </div>
-            <div className={styles.videoFrame}>
-              <iframe ref={videoRef} title="UCBI Corporate Film" src="" allow="autoplay; encrypted-media; picture-in-picture; web-share" allowFullScreen />
-            </div>
+            <section className={styles.videoLayout} aria-labelledby="corporate-film-title">
+              <header className={styles.videoIntro}>
+                <button type="button" className={`btn-close ${styles.videoClose}`} data-bs-dismiss="modal" aria-label="Close video" />
+                <div className={styles.videoIntroContent}>
+                  <p className={styles.videoEyebrow}>UCBI Banking <span /> Corporate Film</p>
+                  <h2 id="corporate-film-title">Strategic <em>Advisory</em></h2>
+                  <p className={styles.videoCopy}>Explore UCBI Banking and our approach to blockchain treasury and institutional growth</p>
+                  <p className={styles.videoNote}>UCBI Banking Blockchain Treasury</p>
+                </div>
+              </header>
+              <div className={styles.videoStage}>
+                <div className={styles.videoFrame}>
+                  <iframe ref={videoRef} title="UCBI Corporate Film" src="" allow="autoplay; encrypted-media; picture-in-picture; web-share" allowFullScreen />
+                </div>
+              </div>
+            </section>
           </div>
         </div>
       </div>

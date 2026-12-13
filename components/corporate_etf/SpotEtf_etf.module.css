@@ -389,6 +389,7 @@
 .chart_card { min-height: 430px; padding: 22px 22px 18px; border: 1px solid #dce5ed; border-radius: 14px; background: #fff; box-shadow: 0 12px 34px rgba(16, 36, 61, .065); backdrop-filter: none; }
 .card_header { padding-bottom: 14px; margin-bottom: 10px; border-bottom: 1px solid #e8edf2; }
 .icon_badge { width: 40px; height: 40px; min-width: 40px; color: #128ba9; background: #eaf7fa; border: 1px solid #d3edf2; box-shadow: none; }
+.icon_badge :global(svg) { width: 21px; height: 21px; stroke-width: 1.8; }
 .header_title { color: #172b44; font-family: Arial, sans-serif; font-size: 13px; font-weight: 650; }
 .header_subtitle { color: #7b8998; font-family: Arial, sans-serif; font-size: 10px; line-height: 1.45; }
 .currency_switcher { border-color: #dce5ed; background: #f5f8fa; }

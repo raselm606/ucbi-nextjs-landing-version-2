@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import { FiBarChart2, FiTrendingUp } from 'react-icons/fi';
 import {
   Bar,
   BarChart,
@@ -19,21 +20,6 @@ const CalendarIcon = () => (
     <line x1="16" y1="2" x2="16" y2="6" />
     <line x1="8" y1="2" x2="8" y2="6" />
     <line x1="3" y1="10" x2="21" y2="10" />
-  </svg>
-);
-
-const DailyFlowIcon = () => (
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    <path d="M4 19V12m5 7V7m5 12v-4m5 4V4" />
-    <path d="m3 8 5-4 5 3 7-5" />
-    <path d="M17 2h3v3" />
-  </svg>
-);
-
-const LineChartIcon = () => (
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    <path d="M3 18h3l3-7 4 4 5-9 3 2" />
-    <path d="M17 6h4v4" />
   </svg>
 );
 
@@ -147,7 +133,7 @@ export default function SpotEtf_etf() {
             <div className={styles.chart_card}>
               <div className={styles.card_header}>
                 <div className={styles.header_left}>
-                  <div className={styles.icon_badge}><DailyFlowIcon /></div>
+                  <div className={styles.icon_badge}><FiBarChart2 aria-hidden="true" /></div>
                   <div>
                     <h3 className={styles.header_title}>Daily Ethereum Spot ETF Net Inflow</h3>
                     <p className={styles.header_subtitle}><CalendarIcon /> {latestDate ? 'Latest update (UTC): ' + latestDate + ' · ' + dailyData.length + ' days' : 'Daily net flow'}</p>
@@ -183,7 +169,7 @@ export default function SpotEtf_etf() {
             <div className={styles.chart_card}>
               <div className={styles.card_header}>
                 <div className={styles.header_left}>
-                  <div className={styles.icon_badge}><LineChartIcon /></div>
+                  <div className={styles.icon_badge}><FiTrendingUp aria-hidden="true" /></div>
                   <div>
                     <h3 className={styles.header_title}>Total Ethereum Spot ETF Net Inflow</h3>
                     <p className={styles.header_subtitle}><CalendarIcon /> {data ? data.windowDays + '-day history · ' + priceText : priceText}</p>

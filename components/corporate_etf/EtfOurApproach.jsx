@@ -13,7 +13,7 @@ export default function EtfOurApproach() {
       <div className={styles.approachGrid}>
         <div className={styles.approachIntro}>
           <p className={styles.eyebrow}>ETF Approach</p>
-          <h2 className={styles.approachTitle}>Institutional Transparency<br />Across Spot Markets</h2>
+          <h2 className={styles.approachTitle}>Institutional Transparency<br /><span className={styles.approachAccent}>Across Spot Markets</span></h2>
           <p style={{ textAlign: "justify", fontSize: "12px" }} className={styles.approachCopy}>
             Real-time tracking of US Ethereum Spot ETFs with market insights tailored for investors</p>
           <Link className={styles.textLink} href="#etf-flows">Discover ETF flows &nbsp; →</Link>

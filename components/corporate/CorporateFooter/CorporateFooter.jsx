@@ -20,7 +20,7 @@ const groups = [
     { label: "Become a Member", href: "#corporate-membership-modal", modal: true  },
   ] },
   { title: "Resources", offset: 1, links: [
-    { label: "Yahoo Finance", href: "https://finance.yahoo.com/quote/UCBI-USD/", target: "_blank" },
+    { label: "Trading View", href: "https://www.tradingview.com/chart/?symbol=UNISWAP4BSC%3AUCBIUSDT_50CDD3.USD", target: "_blank" },
     { label: "Coinmarketcap", href: "https://coinmarketcap.com/currencies/ucbi-banking/", target: "_blank" },
     { label: "Blockchain Explorer", href: "https://bscscan.com/token/0xc888Dca9448D04F045Df801F5369348cDF67fb18#transactions", target: "_blank" },
   ] },
@@ -72,15 +72,21 @@ export default function CorporateFooter() {
           <a target="_blank" href="https://x.com/UCBI_Group" aria-label="X"><FaXTwitter /></a>
           <a target="_blank" href="https://www.youtube.com/@UCBI_Banking" aria-label="YouTube"><FaYoutube /></a> 
         </div>
-        <a
-          className={styles.leiBadge}
-          href="https://lei-europa.eu/company-search/?search=ucbi&country_code=gb&company_id=65710332&company_hash=7f66738f5617a957330418c2954be21a"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="View UCBI on LEI Europa (opens in a new tab)"
-        >
-          <Image src="/lei.png" width={76} height={76} alt="LEI Europa company registration" />
-        </a>
+        <div className={styles.contactDetails}>
+          <a
+            className={styles.leiBadge}
+            href="https://lei-europa.eu/company-search/?search=ucbi&country_code=gb&company_id=65710332&company_hash=7f66738f5617a957330418c2954be21a"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View UCBI on LEI Europa (opens in a new tab)"
+          >
+            <Image src="/lei.png" width={76} height={76} alt="LEI Europa company registration" />
+          </a>
+          <div className={styles.phones} aria-label="Telephone contacts">
+            <a href="tel:+442034456388">+44 20 34 45 63 88 <Image className={styles.phoneFlag} src={uk} width={12} height={13} alt="UK" /></a>
+            <a href="tel:+33184160139">+33 18 41 60 13 9 <Image className={styles.phoneFlag} src={fr} width={12} height={13} alt="France" /></a>
+          </div>
+        </div>
       </div>
       {groups.map((group) => <nav className={styles.linkGroup} key={group.title} aria-label={group.title}>
         <h2>{group.title}</h2>
@@ -102,11 +108,6 @@ export default function CorporateFooter() {
         {notice ? <p className={styles.notice} role="status">{notice}</p> : <p className={styles.privacy}>
           &nbsp; </p>}
 
-          <p className="mb-1"><Link href="tel:+442034456388"  >+44 20 34 45 63 88 
-                            <Image style={{width:"12px", height: "13px", marginTop:'-3px', marginLeft:'6px'}} src={uk} alt="uk"/></Link></p>
-
-                            <p  className="mb-1"><Link  href="tel:+33184160139"  >+33 18 41 60 13 9 
-                  <Image style={{width: "12px", height: "13px", marginTop:'-3px', marginLeft: "6px"}} src={fr} alt="france"/> </Link></p>
       </div>
     </div>
     <div className={styles.bottom}>
@@ -118,7 +119,10 @@ export default function CorporateFooter() {
           <span>EN</span>
           <svg className={navStyles.languageCaret} viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="m1 1.5 5 5 5-5" /></svg>
         </summary>
-        <div className={`${navStyles.languageMenu} ${styles.footerLanguageMenu}`} aria-label="Languages"><Link href="/corporate" hrefLang="en" lang="en" aria-current="page">EN</Link><Link href="/fr" hrefLang="fr" lang="fr">FR</Link></div>
+        {/* <div className={`${navStyles.languageMenu} ${styles.footerLanguageMenu}`} aria-label="Languages">
+          <Link href="/corporate" hrefLang="en" lang="en" aria-current="page">EN</Link>
+          <Link href="/fr" hrefLang="fr" lang="fr">FR</Link>
+          </div> */}
       </details>
     </div>
     <OurTeamModal />

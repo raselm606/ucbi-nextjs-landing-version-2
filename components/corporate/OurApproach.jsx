@@ -13,7 +13,7 @@ export default function OurApproach() {
       <div className={styles.approachGrid}>
         <div className={styles.approachIntro}>
           <p className={styles.eyebrow}>Our Approach</p>
-          <h2 className={styles.approachTitle}>Bridging Traditional Finance<br />and the Digital Asset Economy</h2>
+          <h2 className={styles.approachTitle}>Bridging Traditional Finance<br /><span className={styles.approachAccent}>and the Digital Asset Economy</span></h2>
           <p style={{ textAlign: "justify", fontSize: "12px" }} className={styles.approachCopy}>
             UCBI Group Technologies is shaping the future of institutional digital asset treasury management
              through strategic capital allocation Ethereum accumulation and blockchain innovation connecting

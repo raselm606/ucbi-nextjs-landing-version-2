@@ -10,7 +10,7 @@ const teamProfiles = [
   { name: "Yaakoub Khalfi", role: "Head of Corporate Development & Investor Relations", email: "Yaakoub@ucbibanking.io", linkedin: "https://www.linkedin.com/in/yaakoub-khalfi-280265302?utm_source=share_via&utm_content=profile&utm_medium=member_android", image: "yaakoub.jpg" },
   { name: "Stephane Frydrych", role: "Head of Market Analysis", email: "Stephane@ucbibanking.io", linkedin: "https://www.linkedin.com/in/frydrych-stephane-172130388?utm_source=share_via&utm_content=profile&utm_medium=member_android", image: "stephan.jpg" },
   { name: "Jeremy Perrier", role: "Head of Trading", email: "Jeremy@ucbibanking.io", linkedin: "https://www.linkedin.com/in/jeremy-perrier-a4258439b?utm_source=share_via&utm_content=profile&utm_medium=member_android", image: "jeremy.jpg" },
-  { name: "Oumalek Lahoucine", role: "Head of Diversification", email: "oumalek@ucbibanking.io", linkedin: "https://www.linkedin.com/in/lahoucine-oumalek-379a69116?utm_source=share_via&utm_content=profile&utm_medium=member_android", image: "oumalek.jpg" },
+  { name: "Lahoucine Oumalek ", role: "Head of Diversification", email: "Lahoucine@ucbibanking.io", linkedin: "https://www.linkedin.com/in/lahoucine-oumalek-379a69116?utm_source=share_via&utm_content=profile&utm_medium=member_android", image: "oumalek.jpg" },
 ];
 
 export async function openOurTeamModal() {

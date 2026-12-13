@@ -1,6 +1,7 @@
 'use client';
 
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { FiMaximize2, FiMinimize2 } from 'react-icons/fi';
 import { MarketChart } from '../sections/EthChartExchange/EthChartExchange';
 import styles from './KrakenEthChartExchange_etf.module.css';
 
@@ -21,6 +22,8 @@ export default function KrakenEthChartExchange_etf() {
   const [data, setData] = useState(null);
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(true);
+  const marketCardRef = useRef(null);
+  const [isFullscreen, setIsFullscreen] = useState(false);
 
   const loadMarket = useCallback(async (signal) => {
     try {
@@ -47,6 +50,24 @@ export default function KrakenEthChartExchange_etf() {
     };
   }, [loadMarket]);
 
+  useEffect(() => {
+    const syncFullscreenState = () => setIsFullscreen(document.fullscreenElement === marketCardRef.current);
+    document.addEventListener('fullscreenchange', syncFullscreenState);
+    return () => document.removeEventListener('fullscreenchange', syncFullscreenState);
+  }, []);
+
+  const toggleFullscreen = async () => {
+    const marketCard = marketCardRef.current;
+    if (!marketCard) return;
+
+    try {
+      if (document.fullscreenElement === marketCard) await document.exitFullscreen();
+      else if (!document.fullscreenElement && marketCard.requestFullscreen) await marketCard.requestFullscreen();
+    } catch {
+      setIsFullscreen(false);
+    }
+  };
+
   const ticker = data?.ticker;
   const positive = (ticker?.changePercent ?? 0) >= 0;
   const candles = data?.candles ?? [];
@@ -67,7 +88,7 @@ export default function KrakenEthChartExchange_etf() {
             </div>
           </div>
           <div className="col-lg-8">
-        <div className={styles.market_card} >
+        <div ref={marketCardRef} className={`${styles.market_card} ${isFullscreen ? styles.market_card_fullscreen : ''}`}>
           <div className={styles.market_topline}>
             <div className={styles.asset_identity}>
               <span className={styles.eth_badge} aria-hidden="true">
@@ -78,7 +99,12 @@ export default function KrakenEthChartExchange_etf() {
               </span>
               <span><strong>Ethereum</strong><small>ETH / USD · Kraken spot</small></span>
             </div>
-            <span className={styles.live_status}><i /> LIVE MARKET</span>
+            <div className={styles.topline_actions}>
+              <span className={styles.live_status}><i /> LIVE MARKET</span>
+              <button className={styles.fullscreen_button} type="button" onClick={toggleFullscreen} aria-label={isFullscreen ? 'Exit fullscreen chart' : 'View chart fullscreen'} aria-pressed={isFullscreen} title={isFullscreen ? 'Exit fullscreen' : 'View fullscreen'}>
+                {isFullscreen ? <FiMinimize2 aria-hidden="true" /> : <FiMaximize2 aria-hidden="true" />}
+              </button>
+            </div>
           </div>
 
           <div className={styles.price_summary}>

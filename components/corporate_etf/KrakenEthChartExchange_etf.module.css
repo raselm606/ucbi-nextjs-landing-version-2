@@ -50,7 +50,12 @@
 .header_note span { color: #112e50; font-size: 10px; letter-spacing: 1px; }
 .header_note span:first-child { color: #0cc0df; font-weight: 700; }
 .market_card { overflow: hidden; border: 1px solid rgba(12, 192, 223, .25); border-radius: 16px; background: #00152f; box-shadow: 0 10px 40px rgba(0, 0, 0, .38), inset 0 0 24px rgba(12, 192, 223, .035); }
+.market_card_fullscreen { display: flex; width: 100vw; height: 100vh; max-height: 100vh; flex-direction: column; border: 0; border-radius: 0; overflow: auto; }
 .market_topline { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 25px 8px; }
+.topline_actions { display: flex; align-items: center; gap: 14px; }
+.fullscreen_button { display: grid; width: 34px; height: 34px; flex: 0 0 34px; place-items: center; border: 1px solid #dce4ec; border-radius: 7px; background: #fff; color: #53677f; font-size: 15px; cursor: pointer; transition: border-color .2s ease, color .2s ease, background .2s ease; }
+.fullscreen_button:hover, .fullscreen_button:focus-visible { border-color: #16a8ca; background: #f1fbfd; color: #118eaf; }
+.fullscreen_button:focus-visible { outline: 2px solid rgba(22, 168, 202, .28); outline-offset: 2px; }
 .asset_identity { display: inline-flex; align-items: center; gap: 12px; }
 .eth_badge { display: grid; width: 42px; height: 42px; place-items: center; border: 1px solid rgba(12, 192, 223, .35); border-radius: 50%; background: rgba(12, 192, 223, .1); color: #0cc0df; }
 .eth_badge svg { display: block; width: 23px; height: 23px; }
@@ -100,6 +105,9 @@
 .chart_message_compact { min-height: 220px; padding: 16px; }
 .stale_notice { margin: 0; padding: 4px 25px 10px; color: #f0bf72; font-size: 10px; }
 .market_footer { display: flex; justify-content: space-between; gap: 12px; padding: 12px 24px; border-top: 1px solid rgba(255, 255, 255, .06); color: #71849c; font-size: 9px; }
+.market_card_fullscreen :global(div[class*="chart_wrap_compact"]) { display: flex; min-height: 0; flex: 1; flex-direction: column; }
+.market_card_fullscreen :global(svg[class*="chart_compact"]) { min-height: 300px; height: auto; flex: 1; }
+.market_card_fullscreen .market_footer { margin-top: auto; }
 
 @media (max-width: 991px) {
   .stats_strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -110,6 +118,8 @@
   .section_title { font-size: 23px; }
   .section_inner { padding-top: 70px; padding-bottom: 70px; }
   .market_topline { padding: 18px 16px 8px; }
+  .topline_actions { gap: 8px; }
+  .fullscreen_button { width: 30px; height: 30px; flex-basis: 30px; }
   .price_summary { padding: 10px 16px 18px; gap: 8px; }
   .stats_strip > div { padding: 12px 10px; }
   .stats_strip span { font-size: 7px; }

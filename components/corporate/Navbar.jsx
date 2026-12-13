@@ -47,10 +47,10 @@ export default function CorporateNavbar() {
               <span>EN</span>
               <svg className={styles.languageCaret} viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="m1 1.5 5 5 5-5" /></svg>
             </summary>
-            <div className={styles.languageMenu} aria-label="Languages">
+            {/* <div className={styles.languageMenu} aria-label="Languages">
               <Link href="/corporate" hrefLang="en" lang="en" aria-current="page">EN</Link>
               <Link href="/fr" hrefLang="fr" lang="fr">FR</Link>
-            </div>
+            </div> */}
           </details>
           <Link className={styles.memberButton} href="https://dashboard.ucbibanking.io" target="_blank" rel="noreferrer">Member Access <span aria-hidden="true">→</span></Link>
         </div>
