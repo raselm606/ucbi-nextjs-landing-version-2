@@ -13,10 +13,11 @@ import OurApproach from "@/components/corporate/OurApproach";
 import PartnersCP from "@/components/corporate/PartnersCP";
 import StrategicTreasury from "@/components/corporate/StrategicTreasury/StrategicTreasury";
 import WhatWeDo from "@/components/corporate/WhatWeDo/WhatWeDo";
+import typography from "./LandingPageTypography.module.css";
 const Homepage = () => {
   return (
     <> 
-      <main>
+      <main className={typography.landingPage}>
             <CorporateNavbar />
             <HeroSection />
             <PartnersCP />

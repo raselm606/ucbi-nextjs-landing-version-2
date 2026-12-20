@@ -1,0 +1,11 @@
+.landingPage :global(h2) {
+  font-size: 22px !important;
+  font-weight: 500 !important;
+  line-height: 1.25 !important;
+}
+
+.landingPage :global(footer h2) {
+  font-size: 10px !important;
+  font-weight: 600 !important;
+  line-height: 1.25 !important;
+}

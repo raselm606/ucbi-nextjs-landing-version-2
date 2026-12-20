@@ -1,14 +1,19 @@
-.etfPage :global(section:not([role="dialog"]) h1),
-.etfPage :global(section:not([role="dialog"]) h2),
-.etfPage :global(.scaleable_content h2) {
+.etfPage :global(section:not([role="dialog"]) h1) {
   font-family: Arial, sans-serif !important;
   font-size: 34px !important;
   font-weight: 500 !important;
   line-height: 1.2;
 }
 
-.etfPage :global(#about h2) {
+.etfPage :global(h2) {
+  font-family: Arial, sans-serif !important;
   font-size: 22px !important;
   font-weight: 500 !important;
-  line-height: 1.25;
+  line-height: 1.25 !important;
+}
+
+.etfPage :global(footer h2) {
+  font-size: 10px !important;
+  font-weight: 600 !important;
+  line-height: 1.25 !important;
 }

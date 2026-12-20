@@ -45,7 +45,8 @@ export default function CorporateNavbar() {
                 <path d="M3.5 9h17M3.5 15h17M12 3c2.3 2.4 3.5 5.4 3.5 9s-1.2 6.6-3.5 9c-2.3-2.4-3.5-5.4-3.5-9S9.7 5.4 12 3Z" />
               </svg>
               <span>EN</span>
-              <svg className={styles.languageCaret} viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="m1 1.5 5 5 5-5" /></svg>
+              {/* <svg className={styles.languageCaret} viewBox="0 0 12 8" fill="none" aria-hidden="true">
+                <path d="m1 1.5 5 5 5-5" /></svg> */}
             </summary>
             {/* <div className={styles.languageMenu} aria-label="Languages">
               <Link href="/corporate" hrefLang="en" lang="en" aria-current="page">EN</Link>
