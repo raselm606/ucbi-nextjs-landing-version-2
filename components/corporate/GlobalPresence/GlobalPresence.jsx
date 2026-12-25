@@ -49,7 +49,7 @@ export default function   GlobalPresence() {
         </div>
 
         <div className={styles.map} role="img" aria-label="World map showing UCBI regions in the United Kingdom Europe Africa the Middle East and Asia Pacific">
-          <img className={styles.worldMap} src="/images/corporate/world-grid.svg" alt="" />
+          <img className={styles.worldMap} src="/images/corporate/world-dotted.svg" alt="" />
           {regions.map((region) => (
             <div className={`${styles.marker} ${styles[`marker_${region.className}`]}`} key={region.name} style={{ left: region.x, top: region.y, "--pulse-delay": region.delay }}>
               <i />

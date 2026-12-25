@@ -6,10 +6,10 @@ import { useState } from "react";
 import { FaLinkedinIn, FaXTwitter, FaYoutube } from "react-icons/fa6";
 import { FiArrowRight } from "react-icons/fi";
 import Logo from "../../../public/images/corporate/logo.png";
-import fr from '../../../public/images/france.png';
-import uk from '../../../public/images/uk.png';
 import OurTeamModal, { openOurTeamModal } from "../../corporate/OurTeamModal/OurTeamModal";
 import navStyles from "../../corporate/corporate.module.css";
+import FooterMarketClock, { FooterPhones } from "@/components/shared/FooterMarket/FooterMarket";
+import marketStyles from "@/components/shared/FooterMarket/FooterMarket.module.css";
 import styles from "./EtfCorporateFooter.module.css";
 
 const groups = [
@@ -63,7 +63,7 @@ export default function EtfCorporateFooter() {
   };
 
   return <footer className={styles.footer}>
-    <div className={styles.main}>
+    <div className={`${styles.main} ${marketStyles.mainLayout}`}>
       <div className={styles.brand}>
         <Link href="/" className={styles.logo} aria-label="UCBI Banking home"><Image src={Logo} width={120} height={40} alt="UCBI Banking" /></Link>
         <p style={{textAlign:'justify', textJustify:'inter-character'}}>Our UCBI blockchain private equity holding providing institutional-grade infrastructure market access and the advisory in digital assets</p>
@@ -82,10 +82,6 @@ export default function EtfCorporateFooter() {
           >
             <Image src="/lei.png" width={224} height={100} alt="LEI Europa company registration" />
           </a>
-          <div className={styles.phones} aria-label="Telephone contacts">
-            <a href="tel:+442034456388">+44 20 34 45 63 88 <Image className={styles.phoneFlag} src={uk} width={12} height={13} alt="UK" /></a>
-            <a href="tel:+33184160139">+33 18 41 60 13 9 <Image className={styles.phoneFlag} src={fr} width={12} height={13} alt="France" /></a>
-          </div>
         </div>
       </div>
       {groups.map((group) => <nav className={styles.linkGroup} key={group.title} aria-label={group.title}>
@@ -109,8 +105,10 @@ export default function EtfCorporateFooter() {
           &nbsp; </p>}
 
       </div>
+      <FooterPhones />
     </div>
-    <div className={styles.bottom}>
+    <FooterMarketClock />
+    <div className={`${styles.bottom} ${marketStyles.bottomLayout}`}>
       <p>&copy; 2026 UCBI Group Technologies Ltd All rights reserved | Trading as UCBI Banking | Registered in England & Wales No 16774681</p>
       <nav className={styles.legal} aria-label="Legal">{legalLinks.map(([label, href]) => <a href={href} key={label} target="_blank" rel="noopener noreferrer">{label}</a>)}</nav>
       <details className={`${navStyles.language} ${styles.footerLanguage}`}>

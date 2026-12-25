@@ -1,0 +1,142 @@
+.mainLayout.mainLayout {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 36px 32px 28px;
+  display: grid;
+  grid-template-columns: minmax(220px, 1.9fr) minmax(110px, .85fr) minmax(110px, .8fr) minmax(145px, 1fr) minmax(170px, 1.1fr);
+  grid-template-rows: auto auto;
+  gap: 0;
+}
+.mainLayout > :nth-child(1),
+.mainLayout > :nth-child(2),
+.mainLayout > :nth-child(3) {
+  grid-row: 1 / 3;
+}
+.mainLayout > :nth-child(1) { padding-right: 24px; }
+.mainLayout > :nth-child(4) { grid-column: 4; grid-row: 1; }
+.mainLayout > :nth-child(5) { grid-column: 5; grid-row: 1; }
+.mainLayout > :nth-child(6) {
+  grid-column: 4 / 6;
+  grid-row: 2;
+  border-top: 1px solid rgba(174, 201, 222, .2);
+  margin-top: 16px;
+  padding: 16px 16px 0;
+}
+.phones {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 12px;
+}
+.phones a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  color: #d2dce6;
+  font-size: 12px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.phones a:hover { color: #08b8e9; }
+.phones a span {
+  display: inline-grid;
+  place-items: center;
+  min-width: 28px;
+  height: 21px;
+  padding: 0 5px;
+  border: 1px solid rgba(8, 184, 233, .35);
+  border-radius: 4px;
+  color: #69cce9;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .06em;
+}
+.clock {
+  box-sizing: border-box;
+  width: calc(100% - 64px);
+  max-width: 1216px;
+  margin: 0 auto;
+  padding: 20px 0;
+  border-top: 1px solid rgba(174, 201, 222, .2);
+  display: grid;
+  grid-template-columns: 1.45fr repeat(6, 1fr);
+  align-items: center;
+}
+.clockTitle {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 16px;
+  color: #dce8f2;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .2em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+.clockTitle svg { width: 25px; height: 25px; flex: 0 0 25px; stroke: #08b8e9; stroke-width: 1.3; }
+.market {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  border-left: 1px solid rgba(174, 201, 222, .2);
+  color: #dce8f2;
+}
+.market span { font-size: 10px; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; }
+.market time { font-size: 19px; font-weight: 400; line-height: 1.25; font-variant-numeric: tabular-nums; }
+.bottomLayout.bottomLayout {
+  box-sizing: border-box;
+  width: calc(100% - 64px);
+  max-width: 1216px;
+  padding-left: 0;
+  padding-right: 0;
+}
+@media (max-width: 900px) {
+  .mainLayout.mainLayout {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: auto auto;
+    gap: 22px 0;
+  }
+  .mainLayout > :nth-child(1), .mainLayout > :nth-child(2), .mainLayout > :nth-child(3),
+  .mainLayout > :nth-child(4), .mainLayout > :nth-child(5), .mainLayout > :nth-child(6) {
+    grid-column: auto;
+    grid-row: auto;
+  }
+  .mainLayout > :nth-child(1) { grid-column: span 2; }
+  .mainLayout > :nth-child(5) { grid-column: span 2; border-left: 0; padding: 0; }
+  .mainLayout > :nth-child(6) { grid-column: span 2; margin: 0; padding: 12px 0 0; }
+  .clock { grid-template-columns: repeat(3, 1fr); gap: 18px 0; }
+  .clockTitle { grid-column: 1 / -1; padding-left: 0; }
+}
+@media (max-width: 600px) {
+  .mainLayout.mainLayout { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 28px 20px; }
+  .mainLayout > :nth-child(1), .mainLayout > :nth-child(5), .mainLayout > :nth-child(6) { grid-column: 1 / -1; }
+  .mainLayout > :nth-child(4) { grid-column: 1 / -1; border-left: 0; padding-left: 0; }
+  .clock, .bottomLayout.bottomLayout { width: calc(100% - 40px); }
+  .clock { grid-template-columns: repeat(2, 1fr); }
+  .phones { grid-template-columns: 1fr; }
+}
+
+@media (min-width: 901px) and (max-width: 1120px) {
+  .mainLayout > :nth-child(5) {
+    padding: 2px 0 0 16px;
+    border-top: 0;
+    border-left: 1px solid rgba(174, 201, 222, .2);
+  }
+}
+@media (max-width: 1120px) {
+  .bottomLayout.bottomLayout {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 14px 20px;
+  }
+  .bottomLayout > p { grid-column: 1 / -1; white-space: normal; }
+  .bottomLayout > nav { justify-content: flex-start; flex-wrap: wrap; grid-column: 1; grid-row: 2; }
+  .bottomLayout > details { grid-column: 2; grid-row: 2; justify-self: end; }
+}
+@media (max-width: 600px) {
+  .bottomLayout > nav { grid-column: 1; }
+}

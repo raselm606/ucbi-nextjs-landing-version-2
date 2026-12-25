@@ -1,3 +1,5 @@
+import ApproachStep from "@/components/shared/ApproachStep/ApproachStep";
+import stepStyles from "@/components/shared/ApproachStep/ApproachStep.module.css";
 import Link from "next/link";
 import styles from "../corporate/corporate.module.css";
 
@@ -10,7 +12,7 @@ const steps = [
 export default function EtfOurApproach() {
   return (
     <section className={`${styles.page} ${styles.approach}`} id="about">
-      <div className={styles.approachGrid}>
+      <div className={`${styles.approachGrid} ${stepStyles.grid}`}>
         <div className={styles.approachIntro}>
           <p className={styles.eyebrow}>ETF Approach</p>
           <h2 className={styles.approachTitle}>Institutional Transparency<br /><span className={styles.approachAccent}>Across Spot Markets</span></h2>
@@ -19,9 +21,7 @@ export default function EtfOurApproach() {
           <Link className={styles.textLink} href="#etf-flows">Discover ETF flows &nbsp; →</Link>
         </div>
         {steps.map(({ number, title, copy }) => (
-          <article className={styles.approachItem} key={number}>
-            <p className={styles.step}>{number}</p><h3>{title}</h3><p>{copy}</p>
-          </article>
+          <ApproachStep key={number} number={number} title={title} copy={copy} itemClassName={styles.approachItem} />
         ))}
       </div>
     </section>

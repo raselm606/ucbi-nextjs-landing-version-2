@@ -1,0 +1,65 @@
+.grid.grid {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 28px 32px 32px;
+  display: grid;
+  grid-template-columns: minmax(0, 2.05fr) repeat(3, minmax(0, 1fr));
+  gap: 0;
+}
+.item.item {
+  min-width: 0;
+  padding: 4px 24px 0;
+  border-left: 1px solid #d4dbe3;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.icon {
+  display: block;
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+.number {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #58687a;
+  font-size: 11px;
+  line-height: 1;
+  white-space: nowrap;
+}
+.number::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: #63b4c2;
+}
+.item.item h3 {
+  min-height: 0;
+  margin: 0 0 8px;
+}
+@media (max-width: 900px) {
+  .grid.grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px 0;
+  }
+  .grid > :first-child {
+    grid-column: 1 / -1;
+    padding-right: 0;
+  }
+}
+@media (max-width: 600px) {
+  .grid.grid {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 28px 22px;
+  }
+  .item.item { padding: 4px 0 0 16px; }
+  .header { max-width: 320px; margin-bottom: 12px; }
+}
