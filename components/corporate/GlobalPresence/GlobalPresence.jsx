@@ -5,6 +5,7 @@ import { FiArrowRight } from "react-icons/fi";
 import styles from "./GlobalPresence.module.css";
 
 const regions = [
+  { name: "USA", className: "usa", x: "20.42%", y: "21.43%", delay: "1.5s" },
   { name: "UK", className: "uk", x: "49.2%", y: "21%", delay: "0s" },
   { name: "Europe", className: "europe", x: "54.2%", y: "24.1%", delay: "0.3s" },
   { name: "Africa", className: "africa", x: "55.6%", y: "57.9%", delay: "0.6s" },
@@ -48,14 +49,16 @@ export default function   GlobalPresence() {
           </button>
         </div>
 
-        <div className={styles.map} role="img" aria-label="World map showing UCBI regions in the United Kingdom Europe Africa the Middle East and Asia Pacific">
-          <img className={styles.worldMap} src="/images/corporate/world-dotted.svg" alt="" />
-          {regions.map((region) => (
-            <div className={`${styles.marker} ${styles[`marker_${region.className}`]}`} key={region.name} style={{ left: region.x, top: region.y, "--pulse-delay": region.delay }}>
-              <i />
-              <span>{region.name}</span>
-            </div>
-          ))}
+        <div className={styles.map} role="img" aria-label="World map showing UCBI regions in the USA, United Kingdom, Europe, Africa, the Middle East and Asia Pacific">
+          <div className={styles.mapStage}>
+            <img className={styles.worldMap} src="/images/corporate/world-dotted.svg" alt="" />
+            {regions.map((region) => (
+              <div className={`${styles.marker} ${styles[`marker_${region.className}`]}`} key={region.name} style={{ left: region.x, top: region.y, "--pulse-delay": region.delay }}>
+                <i />
+                <span>{region.name}</span>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
       <div className="modal fade" id="corporate-film-modal" ref={modalRef} tabIndex="-1" aria-label="Corporate film video" aria-hidden="true">

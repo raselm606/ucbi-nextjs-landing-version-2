@@ -16,15 +16,13 @@ export default function OurApproach() {
         <div className={styles.approachIntro}>
           <p className={styles.eyebrow}>Our Approach</p>
           <h2 className={styles.approachTitle}>Bridging Traditional Finance<br /><span className={styles.approachAccent}>and the Digital Asset Economy</span></h2>
-          <p style={{ textAlign: "justify", fontSize: "12px" }} className={styles.approachCopy}>
-            UCBI Group Technologies is shaping the future of institutional digital asset treasury management
-             through strategic capital allocation Ethereum accumulation and blockchain innovation connecting
-              traditional finance with decentralized financial infrastructure to support long term value 
-              creation sustainable growth and institutional excellence</p>
+          <p className={styles.approachCopy}>
+            UCBI Group Technologies is shaping the future of institutional digital asset treasury management through strategic capital allocation Ethereum accumulation and blockchain innovation connecting traditional finance with decentralized financial infrastructure to support long term value creation sustainable growth and institutional excellence
+          </p>
           <Link className={styles.textLink} href="/#about">Discover our approach &nbsp; →</Link>
         </div>
         {steps.map(({ number, title, copy }) => (
-          <ApproachStep key={number} number={number} title={title} copy={copy} itemClassName={styles.approachItem} />
+          <ApproachStep key={number} number={number} title={title} copy={copy} itemClassName={`${styles.approachItem} ${number === "03" ? styles.blockchainStep : ""}`} />
         ))}
       </div>
     </section>

@@ -19,12 +19,12 @@ const groups = [
     { label: "Advisory Services", href: "https://advisory.ucbibanking.io", target: "_blank" },
     { label: "Become a Member", href: "#corporate-membership-modal", modal: true  },
   ] },
-  { title: "Resources", offset: 1, links: [
+  { title: "Resources", links: [
     { label: "Trading View", href: "https://www.tradingview.com/chart/?symbol=UNISWAP4BSC%3AUCBIUSDT_50CDD3.USD", target: "_blank" },
     { label: "Coinmarketcap", href: "https://coinmarketcap.com/currencies/ucbi-banking/", target: "_blank" },
     { label: "Blockchain Explorer", href: "https://bscscan.com/token/0xc888Dca9448D04F045Df801F5369348cDF67fb18#transactions", target: "_blank" },
   ] },
-  { title: "Contact", offset: 2, links: [
+  { title: "Contact", links: [
     { label: "Contact@ucbibanking.io", href: "mailto:contact@ucbibanking.io" },
     { label: "Monday to Friday at 9am to 6pm" },
   ] },
@@ -87,7 +87,6 @@ export default function EtfCorporateFooter() {
       {groups.map((group) => <nav className={styles.linkGroup} key={group.title} aria-label={group.title}>
         <h2>{group.title}</h2>
         <div className={styles.groupItems}>
-          {Array.from({ length: group.offset || 0 }, (_, index) => <span className={styles.menuSpacer} aria-hidden="true" key={`spacer-${index}`} />)}
           {group.links.map(({ label, href, target, modal }) => href
             ? <a href={href} key={label} target={target} rel={target === "_blank" ? "noopener noreferrer" : undefined} data-bs-toggle={modal === true ? "modal" : undefined} data-bs-target={modal === true ? href : undefined} onClick={modal === "team" ? (event) => { event.preventDefault(); openOurTeamModal(); } : undefined}>{label}</a>
             : <span key={label}>{label}</span>)}

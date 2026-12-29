@@ -80,11 +80,19 @@
 
 .map {
   position: relative;
+  display: grid;
+  align-items: center;
   min-height: 340px;
   overflow: hidden;
   border: 0;
   border-radius: 0;
   background: radial-gradient(ellipse at center, #f1f3f5 0%, #fff 78%);
+}
+
+.mapStage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1200 / 560;
 }
 
 .worldMap {

@@ -69,7 +69,7 @@
 .approachIntro .eyebrow { color:#53657a; margin-bottom:13px; }
 .approachTitle { max-width:570px; margin:0 0 8px; color:#10243d; font-size:22px !important; line-height:1.25; font-weight:500 !important; letter-spacing:0; }
 .approachAccent { color:#16a8ca; }
-.approachCopy { max-width:620px; margin:0 0 16px; color:#6a7889; font-size:12px; line-height:1.55; }
+.approachCopy { max-width:620px; margin:0 0 16px; color:#6a7889; font-size:12px; line-height:1.55; text-align:justify; text-justify:inter-character; word-spacing:-.35px; text-align-last:left; text-wrap:pretty; }
 .approachItem { padding:0 32px; border-left:1px solid #d4dbe3; }
 .step { display:flex; align-items:center; gap:12px; margin:0 0 14px; color:#58687a; font-size:12px; }
 .step::after { content:""; width:42px; height:1px; background:#cbd3dc; }
@@ -94,4 +94,9 @@
  .featureGrid { grid-template-columns:1fr 1fr; gap:22px 0; padding:26px var(--content-gutter); }
  .feature { padding:0 12px; border-right:0; } .feature:nth-child(odd) { padding-left:0; } .feature:nth-child(even) { border-left:1px solid #dce1e7; }
  .approachGrid { grid-template-columns:1fr; gap:24px; padding:30px var(--content-gutter); } .approachIntro { padding-right:0; } .approachItem { padding:0 0 0 16px; } .approachItem h3 { min-height:0; max-width:none; } .approachItem p { max-width:none; }
+}
+
+.blockchainStep.blockchainStep h3 {
+  max-width: none;
+  white-space: nowrap;
 }
