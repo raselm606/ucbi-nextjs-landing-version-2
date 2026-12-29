@@ -12,7 +12,6 @@ const links = [
   { label: "Markets", href: "#staking-markets" },
   { label: "Advisory", href: "https://advisory.ucbibanking.io" },
   { label: "ETF", href: "/etf" },
-  { label: "Staking", href: "/staking" },
   { label: "Blog", href: "#staking-blog" },
   { label: "Governance", href: "#corporate-team-modal", modal: true },
   { label: "Contact", href: "#contact" },
@@ -26,7 +25,7 @@ export default function StakingNavbar() {
       </Link>
       <ul className={styles.navLinks}>
         {links.map(({ label, href, modal }) => <li key={label}>
-          <Link className={label === "Staking" ? styles.active : ""} href={href}
+          <Link href={href}
             onClick={modal ? (event) => { event.preventDefault(); openOurTeamModal(); } : undefined}>
             {label}
           </Link>
