@@ -89,7 +89,7 @@ export default function EtfCorporateFooter() {
         <div className={styles.groupItems}>
           {group.links.map(({ label, href, target, modal }) => href
             ? <a href={href} key={label} target={target} rel={target === "_blank" ? "noopener noreferrer" : undefined} data-bs-toggle={modal === true ? "modal" : undefined} data-bs-target={modal === true ? href : undefined} onClick={modal === "team" ? (event) => { event.preventDefault(); openOurTeamModal(); } : undefined}>{label}</a>
-            : <span key={label}>{label}</span>)}
+            : <span className={label.startsWith("Monday") ? styles.hours : undefined} key={label}>{label}</span>)}
         </div>
       </nav>)}
       <div className={styles.newsletter}>

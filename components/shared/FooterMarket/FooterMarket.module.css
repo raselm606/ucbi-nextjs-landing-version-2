@@ -5,7 +5,7 @@
   margin: 0 auto;
   padding: 36px 32px 28px;
   display: grid;
-  grid-template-columns: minmax(220px, 1.9fr) minmax(110px, .85fr) minmax(110px, .8fr) minmax(145px, 1fr) minmax(170px, 1.1fr);
+  grid-template-columns: minmax(220px, 1.9fr) minmax(110px, .85fr) minmax(110px, .8fr) minmax(205px, 1.25fr) minmax(170px, 1.1fr);
   grid-template-rows: auto auto;
   gap: 0;
 }
@@ -119,6 +119,10 @@
   .clock, .bottomLayout.bottomLayout { width: calc(100% - 40px); }
   .clock { grid-template-columns: repeat(2, 1fr); }
   .phones { grid-template-columns: 1fr; }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .mainLayout > :nth-child(4) { grid-column: span 2; }
 }
 
 @media (min-width: 901px) and (max-width: 1120px) {

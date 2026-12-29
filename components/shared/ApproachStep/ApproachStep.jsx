@@ -1,13 +1,13 @@
 import Image from "next/image";
 import styles from "./ApproachStep.module.css";
 
-export default function ApproachStep({ number, title, copy, itemClassName }) {
+export default function ApproachStep({ number, title, copy, itemClassName, iconSrc }) {
   return (
     <article className={`${itemClassName} ${styles.item}`}>
       <div className={styles.header}>
         <Image
           className={styles.icon}
-          src={`/images/corporate/fo/fi${Number(number)}.png`}
+          src={iconSrc || `/images/corporate/fo/fi${Number(number)}.png`}
           alt=""
           width={40}
           height={40}

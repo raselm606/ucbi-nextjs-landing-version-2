@@ -26,8 +26,7 @@ export default function EtfCorporateFeatures() {
             <Image className={styles.featureIcon} src={image} alt="" width={45} height={45} />
             <div>
               <h3>{title}</h3>
-              <p>{copy}</p>
-              <Link className={styles.textLink} href={href}>Learn more &nbsp; →</Link>
+              <p>{copy}</p> 
             </div>
           </article>
         ))}

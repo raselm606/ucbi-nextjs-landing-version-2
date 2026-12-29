@@ -4,9 +4,9 @@ import Link from "next/link";
 import styles from "../corporate/corporate.module.css";
 
 const steps = [
-  { number: "01", title: "Spot Ethereum ETFs", copy: "Track spot Ethereum ETFs from leading issuers in real time" },
-  { number: "02", title: "Real-Time ETF Flows", copy: "Track net inflows and outflows across spot Ethereum ETFs" },
-  { number: "03", title: "Institutional Analytics", copy: "Synchronized pricing data refreshed every 30 seconds" },
+  { number: "01", title: "Wallet Overview", copy: "View wallet balances and token holdings", icon: "wallet_overview.png" },
+  { number: "02", title: "Transaction Tracking", copy: "Track transfers fees and confirmations", icon: "transaction_tracking.png" },
+  { number: "03", title: "PDF Reports", copy: "Download wallet or transaction reports", icon: "pdf_reports.png" },
 ];
 
 export default function EtfOurApproach() {
@@ -14,14 +14,14 @@ export default function EtfOurApproach() {
     <section className={`${styles.page} ${styles.approach}`} id="about">
       <div className={`${styles.approachGrid} ${stepStyles.grid}`}>
         <div className={styles.approachIntro}>
-          <p className={styles.eyebrow}>ETF Approach</p>
-          <h2 className={styles.approachTitle}>Institutional Transparency<br /><span className={styles.approachAccent}>Across Spot Markets</span></h2>
+          <p className={styles.eyebrow}>Blockchain Explorer</p>
+          <h2 className={styles.approachTitle}>Wallets and Transactions<br /><span className={styles.approachAccent}>Across Three Networks</span></h2>
           <p style={{ textAlign: "justify", fontSize: "12px" }} className={styles.approachCopy}>
-            Real-time tracking of US Ethereum Spot ETFs with market insights tailored for investors</p>
-          <Link className={styles.textLink} href="#etf-flows">Discover ETF flows &nbsp; →</Link>
+            Explore public activity on Bitcoin Ethereum and BNB Smart Chain from a single interface</p>
+          <Link className={styles.textLink} href="#etf-flows">Open the explorer &nbsp; →</Link>
         </div>
-        {steps.map(({ number, title, copy }) => (
-          <ApproachStep key={number} number={number} title={title} copy={copy} itemClassName={styles.approachItem} />
+        {steps.map(({ number, title, copy, icon }) => (
+          <ApproachStep key={number} number={number} title={title} copy={copy} iconSrc={`/images/corporate/fo/fa/${icon}`} itemClassName={styles.approachItem} />
         ))}
       </div>
     </section>

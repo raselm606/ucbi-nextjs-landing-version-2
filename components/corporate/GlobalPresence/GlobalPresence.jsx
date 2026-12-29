@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { FiArrowRight } from "react-icons/fi";
 import styles from "./GlobalPresence.module.css";
+import teamModalStyles from "../OurTeamModal/OurTeamModal.module.css";
 
 const regions = [
   { name: "USA", className: "usa", x: "20.42%", y: "21.43%", delay: "1.5s" },
@@ -61,8 +62,8 @@ export default function   GlobalPresence() {
           </div>
         </div>
       </div>
-      <div className="modal fade" id="corporate-film-modal" ref={modalRef} tabIndex="-1" aria-label="Corporate film video" aria-hidden="true">
-        <div className={`modal-dialog modal-dialog-centered modal-xl ${styles.videoDialog}`}>
+      <div className={`modal fade ${teamModalStyles.modal}`} id="corporate-film-modal" ref={modalRef} tabIndex="-1" aria-label="Corporate film video" aria-hidden="true">
+        <div className={`modal-dialog modal-dialog-centered ${teamModalStyles.dialog}`}>
           <div className={`modal-content ${styles.videoContent}`}>
             <section className={styles.videoLayout} aria-labelledby="corporate-film-title">
               <header className={styles.videoIntro}>

@@ -3,8 +3,7 @@ import Link from "next/link";
 import Marquee from "react-fast-marquee";
 import styles from "./Partnerblack.module.css";
 
-const partners = [
-  { name: "YAHOO FINANCE", image: "/images/corporate/partners_black/yahoo.png", href: "https://finance.yahoo.com/quote/UCBI-USD/" },
+const partners = [ 
   { name: "COINBASE", image: "/images/corporate/partners_black/coinbase.png", href: "https://www.coinbase.com/wallet" },
   { name: "KRAKEN", image: "/images/corporate/partners_black/kraken.png", href: "https://www.kraken.com/" },
   { name: "ETHERSCAN", image: "/images/corporate/partners_black/erc.png", href: "https://etherscan.io/token/0xb42b35deca033a23401a1a89007a39343a510d0a" },

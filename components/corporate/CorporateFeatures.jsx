@@ -11,7 +11,7 @@ const features = [
     href:"https://etf.ucbibanking.io/", copy: "Multichain token used in the Group’s liquidity operations", 
     image: "/images/corporate/fo/pi2.png" },
   { title: "Advisory", 
-    href:"https://advisory.ucbibanking.io/", copy: "Institutional advisory on digital assets and blockchain", 
+    href:"https://advisory.ucbibanking.io/", copy: "Digital asset and blockchain advisory", 
     image: "/images/corporate/fo/pi3.png" },
   { title: "Markets", 
     href:"https://advisory.ucbibanking.io/", copy: "A network of partners across Europe Middle East and APAC", 
@@ -25,7 +25,7 @@ export default function CorporateFeatures() {
         {features.map(({ title, copy, image, href }) => (
           <article className={styles.feature} key={title}>
             <Image className={styles.featureIcon} src={image} alt="" width={45} height={45} />
-            <div><h3>{title}</h3><p>{copy}</p><Link className={styles.textLink} href={href}>Learn more &nbsp; →</Link></div>
+            <div><h3>{title}</h3><p>{copy}</p></div>
           </article>
         ))}
       </div>
