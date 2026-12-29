@@ -6,7 +6,7 @@ import Logo from "../../public/images/corporate/logo.png";
 import styles from "../corporate/corporate.module.css";
 import { openOurTeamModal } from "../corporate/OurTeamModal/OurTeamModal";
 
-const links = ["Home", "About", "Markets", "Advisory", "ETF", "Blog", "Governance", "Contact"];
+const links = ["Home", "About", "Markets", "Advisory", "ETF", "Staking", "Blog", "Governance", "Contact"];
 
 export default function EtfCorporateNavbar() {
   return (
@@ -17,7 +17,7 @@ export default function EtfCorporateNavbar() {
         </Link>
         <ul className={styles.navLinks}>
           {links.map((label, index) => (
-            <li key={label}><Link className={index === 0 ? styles.active : ""} href={label === "Governance" ? "#corporate-team-modal" : index === 0 ? "/" : `/#${label.toLowerCase()}`} onClick={label === "Governance" ? (event) => { event.preventDefault(); openOurTeamModal(); } : undefined}>{label}</Link></li>
+            <li key={label}><Link className={label === "ETF" ? styles.active : ""} href={label === "Governance" ? "#corporate-team-modal" : label === "ETF" ? "/etf" : label === "Staking" ? "/staking" : index === 0 ? "/" : `/#${label.toLowerCase()}`} onClick={label === "Governance" ? (event) => { event.preventDefault(); openOurTeamModal(); } : undefined}>{label}</Link></li>
           ))}
         </ul>
         <div className={styles.navActions}>

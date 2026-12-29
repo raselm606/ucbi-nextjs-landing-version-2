@@ -4,6 +4,7 @@ import Marquee from "react-fast-marquee";
 import styles from "./Partnerblack.module.css";
 
 const partners = [ 
+  { name: "LAGOON", image: "/images/corporate/partners_black/lagoon.png", href: "https://app.lagoon.finance/vault/56/0x681d3607caa94b72b85f922b59a20de604bda8ef" },
   { name: "COINBASE", image: "/images/corporate/partners_black/coinbase.png", href: "https://www.coinbase.com/wallet" },
   { name: "KRAKEN", image: "/images/corporate/partners_black/kraken.png", href: "https://www.kraken.com/" },
   { name: "ETHERSCAN", image: "/images/corporate/partners_black/erc.png", href: "https://etherscan.io/token/0xb42b35deca033a23401a1a89007a39343a510d0a" },

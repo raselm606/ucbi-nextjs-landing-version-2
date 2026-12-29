@@ -1,0 +1,19 @@
+.stakingPage :global(section:not([role="dialog"]):not([data-page-hero]) h1) {
+  font-family: Arial, sans-serif !important;
+  font-size: 34px !important;
+  font-weight: 500 !important;
+  line-height: 1.2;
+}
+
+.stakingPage :global(h2) {
+  font-family: Arial, sans-serif !important;
+  font-size: 22px !important;
+  font-weight: 500 !important;
+  line-height: 1.25 !important;
+}
+
+.stakingPage :global(footer h2) {
+  font-size: 10px !important;
+  font-weight: 600 !important;
+  line-height: 1.25 !important;
+}

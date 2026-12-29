@@ -12,6 +12,7 @@ const links = [
   { label: "Markets", href: "#markets" },
   { label: "Advisory", href: "https://advisory.ucbibanking.io" },
   { label: "ETF", href: "/etf" },
+  { label: "Staking", href: "/staking" },
   { label: "Blog", href: "#blog" },
   { label: "Governance", href: "#corporate-team-modal", modal: true },
   { label: "Contact", href: "#contact" },
