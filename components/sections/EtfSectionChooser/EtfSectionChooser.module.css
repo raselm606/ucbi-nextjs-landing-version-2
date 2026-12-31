@@ -72,12 +72,11 @@
 }
 .close_button:hover, .close_button:focus-visible { border-color: #78cce2; background: rgba(255,255,255,.1); }
 .dialog_body { position: relative; margin-top: -34px; padding: 0 36px 20px; }
-.destination_grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+.destination_grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 12px; }
 .destination_card {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  grid-column: span 2;
   min-width: 0;
   min-height: 188px;
   padding: 18px 20px 14px;
@@ -90,7 +89,6 @@
   box-shadow: 0 5px 14px rgba(24, 54, 76, .07);
   transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
 }
-.destination_card:nth-child(4) { grid-column: 2 / span 2; }
 .destination_card:hover, .destination_card:focus-visible {
   transform: translateY(-2px);
   border-color: #72d7f7;
@@ -130,8 +128,7 @@
   .dialog_header { padding: 20px 22px 52px; }
   .dialog_body { padding: 0 22px 16px; margin-top: -28px; }
   .destination_grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-  .destination_card, .destination_card:nth-child(4) { grid-column: auto; min-height: 160px; padding: 14px; }
-  .destination_card:last-child { grid-column: 1 / -1; min-height: 135px; }
+  .destination_card { grid-column: auto; min-height: 160px; padding: 14px; }
   .artwork { opacity: .45; width: 38%; }
 }
 @media (max-width: 480px) {
@@ -141,7 +138,7 @@
   .dialog_body { padding: 0 12px 12px; }
   .heading_row { max-width: 100%; }
   .artwork { opacity: .2; }
-  .destination_card, .destination_card:nth-child(4) { padding: 11px; }
+  .destination_card { padding: 11px; }
   .card_topline { gap: 5px; margin-bottom: 10px; }
   .card_category { font-size: 8px; letter-spacing: .5px; }
   .card_title { font-size: 14px; }

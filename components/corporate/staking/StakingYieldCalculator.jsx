@@ -32,6 +32,6 @@ export default function StakingYieldCalculator() {
       <div><span>Potential rewards</span><strong className={styles.reward}>+{format.format(rewards)}</strong><small>UCBI</small></div>
     </div>
     <div className={styles.total} aria-live="polite"><span>Illustrative total</span><strong>{format.format(amount + rewards)} <small>UCBI</small></strong></div>
-    <p className={styles.disclaimer}>This example assumes the 6% target is achieved without compounding. Rewards are not guaranteed.</p>
+    <p className={styles.disclaimer}>This example assumes the 6% target is achieved without compounding</p>
   </div>;
 }

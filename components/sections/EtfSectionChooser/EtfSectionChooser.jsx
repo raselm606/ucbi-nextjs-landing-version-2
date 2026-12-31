@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { FiActivity, FiArrowRight, FiArrowUp, FiBarChart2, FiFileText, FiGlobe, FiRepeat, FiX } from 'react-icons/fi';
+import { useRouter } from 'next/navigation';
+import { FiActivity, FiArrowRight, FiArrowUp, FiBarChart2, FiFileText, FiGlobe, FiLayers, FiRepeat, FiX } from 'react-icons/fi';
 import styles from './EtfSectionChooser.module.css';
 import { etfSectionLinks } from './etfSectionLinks';
 
@@ -16,7 +17,10 @@ const destinations = [
     description: 'Compare key Ethereum ETF metrics in one place', icon: FiFileText },
   { id: 'top-exchanges', number: '05', category: 'GLOBAL MARKETS', title: 'Crypto Exchanges', 
     description: 'See leading exchanges ranked by reported trading volume', icon: FiGlobe },
-].map((destination, index) => ({ ...destination, ...etfSectionLinks[index] }));
+].map((destination, index) => ({ ...destination, ...etfSectionLinks[index] })).concat({
+  id: 'staking', href: '/staking', number: '06', category: 'UCBI EARN', title: 'UCBI Staking',
+  description: 'Explore UCBI Earn staking and the dedicated Lagoon vault', icon: FiLayers,
+});
 
 function EthereumArtwork() {
   return (
@@ -40,6 +44,7 @@ function EthereumArtwork() {
 }
 
 export default function EtfSectionChooser() {
+  const router = useRouter();
   const dialogRef = useRef(null);
   const [isOpen, setIsOpen] = useState(true);
   const [isNavOpen, setIsNavOpen] = useState(false);
@@ -90,6 +95,13 @@ export default function EtfSectionChooser() {
 
   const close = () => setIsOpen(false);
   const goToSection = (id) => {
+    const destination = destinations.find((item) => item.id === id);
+    if (destination?.href) {
+      setIsNavOpen(false);
+      setIsOpen(false);
+      router.push(destination.href);
+      return;
+    }
     const target = document.getElementById(id);
     if (!target) return;
     const top = target.getBoundingClientRect().top + window.scrollY - 88;
@@ -98,6 +110,10 @@ export default function EtfSectionChooser() {
     setIsNavOpen(false);
   };
   const chooseSection = (id) => {
+    if (destinations.find((item) => item.id === id)?.href) {
+      goToSection(id);
+      return;
+    }
     close();
     window.setTimeout(() => {
       goToSection(id);
@@ -107,6 +123,7 @@ export default function EtfSectionChooser() {
   useEffect(() => {
     if (isOpen) return undefined;
     const targets = destinations
+      .filter(({ href }) => !href)
       .map(({ id }) => document.getElementById(id))
       .filter(Boolean);
     if (!targets.length) return undefined;
@@ -146,7 +163,7 @@ export default function EtfSectionChooser() {
                 </span>
                 <span className={styles.card_title}>{title}</span>
                 <span className={styles.card_description}>{description}</span>
-                <span className={styles.card_action}>Go to section <FiArrowRight aria-hidden="true" /></span>
+                <span className={styles.card_action}>{id === 'staking' ? 'Explore UCBI Staking' : 'Go to section'} <FiArrowRight aria-hidden="true" /></span>
               </button>
             ))}
           </div>

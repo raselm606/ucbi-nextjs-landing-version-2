@@ -10,16 +10,16 @@ import StakingLifecycleIcon from "./StakingLifecycleIcon";
 
 const flows = {
   deposit: [
-    { title: "Request deposit", role: "Holder", icon: "deposit", copy: "The deposit request is queued for the next settlement cycle." },
-    { title: "Valuation", role: "Valuation provider", icon: "valuation", copy: "The provider publishes the valuation used to price vault shares." },
-    { title: "Settlement", role: "Curator", icon: "settlement", copy: "The curator settles the deposit and mints shares at the published valuation." },
-    { title: "Claim shares", role: "Holder · Optional", icon: "claim", copy: "Available shares can be claimed into the holder’s wallet." },
+    { title: "Request deposit", role: "Holder", icon: "deposit", copy: "The deposit request is queued for the next settlement cycle" },
+    { title: "Valuation", role: "Valuation provider", icon: "valuation", copy: "The provider publishes the valuation used to price vault shares" },
+    { title: "Settlement", role: "Curator", icon: "settlement", copy: "The curator settles the deposit and mints shares at the published valuation" },
+    { title: "Claim shares", role: "Holder Optional", icon: "claim", copy: "Available shares can be claimed into the holder’s wallet" },
   ],
   redeem: [
     { title: "Request redemption", role: "Holder", icon: "redeem", copy: "The redemption request is queued with the vault shares for settlement." },
-    { title: "Valuation", role: "Valuation provider", icon: "valuation", copy: "The published valuation determines the value of the requested shares." },
-    { title: "Settlement", role: "Curator", icon: "settlement", copy: "The curator settles the request and sets the underlying assets aside." },
-    { title: "Claim assets", role: "Holder", icon: "claim", copy: "The settled underlying assets can be withdrawn to the holder’s wallet." },
+    { title: "Valuation", role: "Valuation provider", icon: "valuation", copy: "The published valuation determines the value of the requested shares" },
+    { title: "Settlement", role: "Curator", icon: "settlement", copy: "The curator settles the request and sets the underlying assets aside" },
+    { title: "Claim assets", role: "Holder", icon: "claim", copy: "The settled underlying assets can be withdrawn to the holder’s wallet" },
   ],
 };
 
@@ -38,7 +38,7 @@ export default function StakingVaultGuide() {
         <div>
           <p className={styles.eyebrow}><span /> Vault guide</p>
           <h2 id="vault-guide-title">Understand the <em>vault lifecycle</em></h2>
-          <p className={styles.description}>Explore how requests move through the Lagoon vault from valuation to settlement and claiming.</p>
+          <p className={styles.description}>Explore how requests move through the Lagoon vault from valuation to settlement and claiming</p>
         </div>
         <div className={styles.profile}>
           <StakingLineArtwork className={styles.profileArtwork} />
@@ -68,7 +68,7 @@ export default function StakingVaultGuide() {
             <p>{copy}</p>
           </li>)}
         </ol>
-        <p className={styles.note}>This overview describes the process shown by Lagoon. Timing depends on the vault’s settlement cycle.</p>
+        <p className={styles.note}>This overview describes the process shown by Lagoon with timing dependent on the vault’s settlement cycle</p>
       </div>
     </div>
   </section>;

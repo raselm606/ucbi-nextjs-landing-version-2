@@ -18,7 +18,7 @@ export default function StakingExample() {
         <div className={styles.intro}>
           <p className={styles.eyebrow}><span /> Yield illustration</p>
           <h2 className={styles.heading} id="staking-example-title">Understanding <em>UCBI Earn</em></h2>
-          <p className={styles.description}>See how the targeted annual yield could translate into additional UCBI over one year.</p>
+          <p className={styles.description}>See how the targeted annual yield could translate into additional UCBI over one year</p>
           <div className={styles.target}><strong>6%</strong><span>Target annual yield</span></div>
         </div>
         <StakingYieldCalculator />
@@ -29,7 +29,7 @@ export default function StakingExample() {
         <div className={styles.statusIntro}>
           <p className={styles.darkEyebrow}><span /> Development update</p>
           <h2 className={styles.heading} id="staking-status-title">Explore the <em>Lagoon vault</em></h2>
-          <p>UCBI Earn is in development. Explore the vault on Lagoon Finance and follow the upcoming release of participation details.</p>
+          <p>Explore the vault on Lagoon Finance while UCBI Earn is in development and follow the upcoming release of participation details</p>
           <Link className={styles.button} href={vaultUrl} target="_blank" rel="noreferrer">
             View vault on Lagoon Finance <FiArrowUpRight aria-hidden="true" />
           </Link>
@@ -40,7 +40,7 @@ export default function StakingExample() {
             <span className={styles.badge}><i /> In development</span>
           </div>
           <h3>Participation details</h3>
-          <p>Further information will be communicated once the solution is fully operational.</p>
+          <p>Further information will be communicated once the solution is fully operational</p>
           <ul>
             {participationDetails.map(({ label, Icon }) => <li key={label}>
               <span className={styles.detailIcon}><Icon aria-hidden="true" /></span>

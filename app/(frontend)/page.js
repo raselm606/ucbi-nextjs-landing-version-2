@@ -15,7 +15,7 @@ import StrategicTreasury from "@/components/corporate/StrategicTreasury/Strategi
 import WhatWeDo from "@/components/corporate/WhatWeDo/WhatWeDo";
 import typography from "./LandingPageTypography.module.css";
 import FloatingSectionNav from "@/components/shared/FloatingSectionNav/FloatingSectionNav";
-import { etfSectionLinks } from "@/components/sections/EtfSectionChooser/etfSectionLinks";
+import { marketSectionLinks } from "@/components/sections/EtfSectionChooser/etfSectionLinks";
 const Homepage = () => {
   return (
     <> 
@@ -35,7 +35,7 @@ const Homepage = () => {
             <CryptoPrice />
             <CorporateBlogs />
             <CorporateFooter />
-            <FloatingSectionNav destinations={etfSectionLinks} basePath="/etf" label="ETF page sections" />
+            <FloatingSectionNav destinations={marketSectionLinks} basePath="/etf" label="Market and staking sections" />
           </main>
     </>
   )

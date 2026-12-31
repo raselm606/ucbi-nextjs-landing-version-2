@@ -10,7 +10,7 @@ import StakingBlogsFeed from "@/components/corporate/staking/StakingBlogs/Stakin
 import StakingFooter from "@/components/corporate/staking/StakingFooter/StakingFooter";
 import typography from "./StakingPageTypography.module.css";
 import FloatingSectionNav from "@/components/shared/FloatingSectionNav/FloatingSectionNav";
-import { etfSectionLinks } from "@/components/sections/EtfSectionChooser/etfSectionLinks";
+import { marketSectionLinks } from "@/components/sections/EtfSectionChooser/etfSectionLinks";
 
 export const metadata = {
   title: "UCBI Banking – Staking & Digital Asset Yield",
@@ -30,7 +30,7 @@ export default function StakingPage() {
       <div id="staking-markets"><StakingCryptoPrice /></div>
       <div id="staking-blog"><StakingBlogsFeed /></div>
       <StakingFooter />
-      <FloatingSectionNav destinations={etfSectionLinks} basePath="/etf" label="ETF page sections" />
+      <FloatingSectionNav destinations={marketSectionLinks} basePath="/etf" label="Market and staking sections" />
     </main>
   </>;
 }

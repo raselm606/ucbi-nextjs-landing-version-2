@@ -77,9 +77,9 @@ export default function FloatingSectionNav({ destinations, label = "Page section
   return <div ref={rootRef} className={`${styles.section_nav} ${navStyles.nav}`}>
     {open && <nav className={styles.section_menu} aria-label={label}>
       <span className={styles.menu_heading}>JUMP TO SECTION</span>
-      {destinations.map(({ id, title }, index) => <a key={id} href={`${basePath}#${id}`}
+      {destinations.map(({ id, title, href }, index) => <a key={id} href={href || `${basePath}#${id}`}
         className={`${styles.menu_item} ${active === id ? styles.menu_item_active : ""}`}
-        aria-current={active === id ? "location" : undefined} onClick={basePath ? () => setOpen(false) : (event) => navigate(event, id)}>
+        aria-current={active === id ? "location" : undefined} onClick={basePath || href ? () => setOpen(false) : (event) => navigate(event, id)}>
         <span className={styles.menu_number}>{String(index + 1).padStart(2, "0")}</span>
         <span>{title}</span>
         <span className={styles.menu_arrow} aria-hidden="true">↗</span>

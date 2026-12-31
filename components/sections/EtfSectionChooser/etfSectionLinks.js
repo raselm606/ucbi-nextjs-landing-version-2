@@ -5,3 +5,8 @@ export const etfSectionLinks = [
   { id: "etf-overview", title: "ETF Overview" },
   { id: "top-exchanges", title: "Crypto Exchanges" },
 ];
+
+export const marketSectionLinks = [
+  ...etfSectionLinks,
+  { id: "staking", title: "UCBI Staking", href: "/staking" },
+];
