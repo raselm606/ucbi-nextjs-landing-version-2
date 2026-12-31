@@ -71,8 +71,8 @@ export default function   GlobalPresence() {
                 <div className={styles.videoIntroContent}>
                   <p className={styles.videoEyebrow}>UCBI Banking <span /> Corporate Film</p>
                   <h2 id="corporate-film-title">Strategic <em>Advisory</em></h2>
-                  <p className={styles.videoCopy}>Explore UCBI Banking and our approach to blockchain treasury and institutional growth</p>
-                  <p className={styles.videoNote}>UCBI Banking Blockchain Treasury</p>
+                  <p className={styles.videoCopy}>Discover our vision for digital asset treasury management and institutional growth through advanced blockchain infrastructure</p>
+                  <p className={styles.videoNote}>UCBI Banking Institutional Blockchain Solutions</p>
                 </div>
               </header>
               <div className={styles.videoStage}>
