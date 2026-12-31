@@ -14,6 +14,8 @@ import PartnersCP from "@/components/corporate/PartnersCP";
 import StrategicTreasury from "@/components/corporate/StrategicTreasury/StrategicTreasury";
 import WhatWeDo from "@/components/corporate/WhatWeDo/WhatWeDo";
 import typography from "./LandingPageTypography.module.css";
+import FloatingSectionNav from "@/components/shared/FloatingSectionNav/FloatingSectionNav";
+import { etfSectionLinks } from "@/components/sections/EtfSectionChooser/etfSectionLinks";
 const Homepage = () => {
   return (
     <> 
@@ -33,6 +35,7 @@ const Homepage = () => {
             <CryptoPrice />
             <CorporateBlogs />
             <CorporateFooter />
+            <FloatingSectionNav destinations={etfSectionLinks} basePath="/etf" label="ETF page sections" />
           </main>
     </>
   )

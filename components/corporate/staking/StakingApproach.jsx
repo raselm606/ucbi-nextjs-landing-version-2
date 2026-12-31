@@ -6,7 +6,7 @@ import styles from "@/components/corporate/corporate.module.css";
 const steps = [
   { number: "01", title: "Hold UCBI", copy: "Keep UCBI in your wallet before depositing", icon: "hold-ucbi" },
   { number: "02", title: "Deposit to Vault", copy: "Deposit UCBI into the dedicated vault", icon: "deposit-vault" },
-  { number: "03", title: "Earn Rewards", copy: "Receive rewards in UCBI if the target is achieved", icon: "earn-rewards" },
+  { number: "03", title: "Earn Rewards", copy: "Receive rewards in UCBI if the target is achieved", icon: "earn-rewards-growth" },
 ];
 
 export default function StakingApproach() {

@@ -9,10 +9,12 @@ import StakingCryptoPrice from "@/components/corporate/staking/StakingCryptoPric
 import StakingBlogsFeed from "@/components/corporate/staking/StakingBlogs/StakingBlogsFeed";
 import StakingFooter from "@/components/corporate/staking/StakingFooter/StakingFooter";
 import typography from "./StakingPageTypography.module.css";
+import FloatingSectionNav from "@/components/shared/FloatingSectionNav/FloatingSectionNav";
+import { etfSectionLinks } from "@/components/sections/EtfSectionChooser/etfSectionLinks";
 
 export const metadata = {
-  title: "UCBI Earn | UCBI Banking",
-  description: "Explore the planned UCBI Earn staking solution powered by Lagoon Finance",
+  title: "UCBI Banking – Staking & Digital Asset Yield",
+  description: "Earn potential rewards in UCBI through a dedicated staking vault on BNB Smart Chain targeting a 6% annual yield powered by Lagoon Finance and treasury-funded rewards.",
 };
 
 export default function StakingPage() {
@@ -28,6 +30,7 @@ export default function StakingPage() {
       <div id="staking-markets"><StakingCryptoPrice /></div>
       <div id="staking-blog"><StakingBlogsFeed /></div>
       <StakingFooter />
+      <FloatingSectionNav destinations={etfSectionLinks} basePath="/etf" label="ETF page sections" />
     </main>
   </>;
 }

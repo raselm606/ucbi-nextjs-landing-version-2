@@ -1,45 +1,93 @@
-.section { background: #fff; color: #10243d; font-family: Arial, sans-serif; }
-.inner { box-sizing: border-box; max-width: 1160px; margin: 0 auto; padding: 58px 32px; }
-.intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: 36px; align-items: center; margin-bottom: 26px; }
-.eyebrow, .smallLabel { margin: 0 0 12px; color: #526b80; font-size: 10px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
+.section { background: #edf2f6; color: #102b43; font-family: Arial, sans-serif; }
+.inner { box-sizing: border-box; max-width: 1440px; margin: auto; padding: 34px 28px 42px 88px; }
+.intro { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 6vw, 100px); align-items: center; margin-bottom: 32px; }
+.eyebrow, .smallLabel, .profileLabel { margin: 0 0 14px; color: #46647a; font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
 .eyebrow { display: flex; align-items: center; gap: 10px; }
-.eyebrow span { width: 22px; height: 2px; background: #00a6c7; }
-.section .intro h2 { margin: 0 0 12px; color: #10243d; font-size: clamp(27px, 3vw, 38px) !important; font-weight: 500 !important; line-height: 1.15 !important; letter-spacing: -.035em; }
-.intro h2 em { color: #008cac; font-style: normal; }
-.description { max-width: 520px; margin: 0; color: #53697d; font-size: 15px; line-height: 1.65; }
-.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid #dce5ed; border-radius: 9px; background: #f5f8fb; }
-.fact { display: flex; flex-direction: column; gap: 9px; padding: 14px 12px; border-left: 1px solid #dce5ed; }
-.fact:first-child { border-left: 0; }
-.fact svg { color: #008cac; font-size: 18px; }
+.eyebrow span { width: 30px; height: 2px; background: #00a8c8; }
+.section .intro h2 { margin: 0 0 14px; color: #102b43; font-size: 22px !important; font-weight: 500 !important; line-height: 1.13 !important; letter-spacing: -.04em; }
+.intro h2 em { color: #008ba7; font-style: normal; }
+.description { max-width: 530px; margin: 0; color: #4b6377; font-size: 12px; line-height: 1.55; text-align: justify; text-justify: inter-character; word-spacing: -.35px; text-align-last: left; }
+.profile { padding: 23px 24px; border: 1px solid #284b64; border-radius: 14px; background: linear-gradient(120deg, #102c43, #17445e); box-shadow: 0 10px 24px #102b4312; }
+.profileLabel { color: #80d5e6; margin-bottom: 18px; }
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.fact { display: flex; flex-direction: column; gap: 9px; padding: 0 14px; border-left: 1px solid #426278; }
+.fact:first-child { padding-left: 0; border: 0; }
+.fact svg { color: #55cce4; font-size: 21px; }
 .fact span, .fact strong { display: block; }
-.fact span { margin-bottom: 4px; color: #60758a; font-size: 11px; }
-.fact strong { color: #10243d; font-size: 13px; font-weight: 600; line-height: 1.35; }
-.guide { padding: clamp(18px, 3vw, 32px); border: 1px solid #d8e2eb; border-radius: 12px; background: #f4f7fa; }
-.guideHeader { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 22px; }
-.smallLabel { margin-bottom: 5px; font-size: 9px; }
-.guideHeader h3 { margin: 0; color: #10243d; font-size: 22px; font-weight: 600; }
-.switcher { display: inline-flex; gap: 3px; padding: 4px; border: 1px solid #d4dfe8; border-radius: 8px; background: #e7edf3; }
-.switcher button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 8px 12px; border: 0; border-radius: 5px; background: transparent; color: #496278; font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
-.switcher button[aria-pressed="true"] { background: #fff; color: #087b94; box-shadow: 0 1px 4px #10243d18; }
+.fact span { margin-bottom: 4px; color: #b2c9d8; font-size: 12px; }
+.fact strong { color: #f3f9fc; font-size: 15px; font-weight: 600; line-height: 1.35; }
+.guide { padding: clamp(22px, 3vw, 40px); border: 1px solid #d6e1e9; border-radius: 16px; background: white; box-shadow: 0 12px 32px #17354d09; }
+.guideHeader { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 22px; border-bottom: 1px solid #e0e8ef; }
+.smallLabel { margin-bottom: 6px; font-size: 10px; }
+.guideHeader h3 { margin: 0; color: #102b43; font-size: 24px; font-weight: 600; }
+.switcher { display: inline-flex; gap: 3px; padding: 4px; border: 1px solid #d4e0e9; border-radius: 9px; background: #edf2f6; }
+.switcher button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 10px 15px; border: 0; border-radius: 6px; background: transparent; color: #496278; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.switcher button[aria-pressed="true"] { background: #12374f; color: #fff; }
 .switcher button:focus-visible { outline: 2px solid #008cac; outline-offset: 2px; }
-.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
-.steps li { padding: 16px; border: 1px solid #dce5ed; border-radius: 8px; background: #fff; }
-.stepTop { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
-.stepIcon { display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid #cbe4eb; border-radius: 8px; background: #e9f6f9; color: #008cac; font-size: 19px; }
-.number { color: #71869a; font-size: 11px; font-weight: 600; }
-.steps h4 { margin: 0 0 6px; color: #10243d; font-size: 15px; font-weight: 600; }
-.role { display: inline-block; color: #087b94; font-size: 10px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
-.steps p, .note { color: #53697d; font-size: 12px; line-height: 1.6; }
-.steps p { margin: 10px 0 0; }
-.note { margin: 16px 0 0; font-size: 11px; }
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin: 26px 0 0; padding: 0; list-style: none; }
+.steps li { position: relative; min-width: 0; }
+.stepTop { position: relative; display: flex; align-items: center; gap: 10px; margin-bottom: 18px; }
+.stepTop::after { position: absolute; left: 0; right: -20px; top: 50%; height: 1px; background: #c5dce6; content: ""; }
+.steps li:last-child .stepTop::after { right: 0; }
+.stepIcon, .number { position: relative; z-index: 1; }
+.stepIcon { display: grid; width: 46px; height: 46px; place-items: center; border: 1px solid #b9dce6; border-radius: 12px; background: #e9f7fa; color: #007f9c; font-size: 23px; }
+.number { padding: 4px 8px; border-radius: 20px; background: white; color: #547187; font-size: 11px; font-weight: 600; }
+.steps h4 { margin: 0 0 7px; color: #102b43; font-size: 17px; font-weight: 600; }
+.role { display: inline-block; color: #087b94; font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.steps p, .note { color: #526a7d; font-size: 12px; line-height: 1.55; text-align: justify; text-justify: inter-character; word-spacing: -.35px; text-align-last: left; }
+.steps p { margin: 9px 0 0; }
+.note { margin: 24px 0 0; padding-top: 15px; border-top: 1px solid #e0e8ef; }
+@media (max-width: 1000px) {
+ .inner { padding-left: 32px; }
+}
 @media (max-width: 850px) {
-  .intro { grid-template-columns: 1fr; gap: 20px; }
-  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+ .intro { grid-template-columns: 1fr; gap: 22px; }
+ .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 26px; }
+ .steps li:nth-child(2) .stepTop::after { right: 0; }
 }
 @media (max-width: 520px) {
-  .inner { padding: 36px 20px; }
-  .guideHeader { align-items: flex-start; flex-direction: column; }
-  .steps { grid-template-columns: 1fr; }
-  .fact { padding: 10px 8px; }
-  .fact strong { font-size: 11px; }
+ .inner { padding: 30px 22px; }
+ .guideHeader { align-items: flex-start; flex-direction: column; }
+ .steps { grid-template-columns: 1fr; }
+ .stepTop::after { right: 0; }
+ .profile { padding: 18px 14px; }
+ .fact { padding: 0 8px; }
+ .fact strong { font-size: 12px; }
 }
+
+/* Vault profile and lifecycle refinements */
+.profile { position: relative; overflow: hidden; background: linear-gradient(120deg, #102c43, #17445e); }
+.fact svg { padding: 6px; box-sizing: content-box; border: 1px solid #3a6176; border-radius: 9px; background: #1b4056; }
+.guide { border-radius: 16px; border-color: #d0dee7; box-shadow: 0 8px 24px #183b5010; }
+.guideHeader h3 { font-size: 20px; font-weight: 500; }
+.switcher button { transition: background .15s ease, color .15s ease; }
+.switcher button:not([aria-pressed="true"]):hover { background: #fff; }
+.stepIcon { box-shadow: 0 2px 5px #12374f0a; }
+.number { border: 1px solid #d8e5ec; }
+.steps h4 { font-size: 15px; font-weight: 600; }
+.role { letter-spacing: .09em; }
+
+.profileArtwork { position: absolute; inset: 0 0 0 auto; width: 78%; height: 100%; color: #65d5ed; opacity: .23; pointer-events: none; mask-image: linear-gradient(90deg, transparent, #000 42%); }
+.profileLabel, .facts { position: relative; z-index: 1; }
+
+.guide { position: relative; isolation: isolate; overflow: hidden; background: linear-gradient(120deg, #fff 50%, #f4fafc); }
+.guideArtwork { position: absolute; z-index: -1; top: -38px; right: -12px; width: min(62%, 620px); height: 180px; color: #159db6; opacity: .19; pointer-events: none; mask-image: linear-gradient(225deg, #000, transparent 75%); }
+.guideHeader, .steps, .note { position: relative; }
+.stepTop::after { height: 2px; background: linear-gradient(90deg, #b9dce6, #d6e6ee); }
+.stepIcon { background: linear-gradient(145deg, #f2fbfd, #dceff5); border-color: #b5dce7; }
+@media (max-width: 520px) {
+ .guideArtwork { width: 85%; height: 120px; }
+}
+
+/* Illustrated controls and lifecycle milestones */
+.switcher { padding: 4px; gap: 4px; border: 1px solid #cfdee7; background: #edf3f6; border-radius: 10px; }
+.switcher button { gap: 7px; padding: 6px 12px; border-radius: 7px; }
+.switcher button svg { width: 23px; height: 23px; }
+.switcher button[aria-pressed="true"] { background: linear-gradient(120deg, #12374f, #20516b); box-shadow: 0 2px 6px #102b4520; }
+.switcher button[aria-pressed="true"] svg { background: #e5f6fa; border-radius: 5px; padding: 2px; box-sizing: border-box; }
+.stepIcon { width: 48px; height: 48px; background: #f0f8fb; border: 1px solid #bcdce7; border-radius: 11px; box-shadow: 0 3px 8px #17354d0c; }
+.stepIcon svg { width: 37px; height: 37px; }
+.stepTop { gap: 8px; }
+.number { color: #087b94; border-color: #c7dfe8; font-variant-numeric: tabular-nums; }
+.guideHeader h3 { font-size: 20px; font-weight: 500; }
+.steps h4 { font-size: 15px; }

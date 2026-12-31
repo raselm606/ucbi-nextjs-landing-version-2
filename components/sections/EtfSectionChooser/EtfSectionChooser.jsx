@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { FiActivity, FiArrowRight, FiArrowUp, FiBarChart2, FiFileText, FiGlobe, FiRepeat, FiX } from 'react-icons/fi';
 import styles from './EtfSectionChooser.module.css';
+import { etfSectionLinks } from './etfSectionLinks';
 
 const destinations = [
   { id: 'kraken-ethereum-market', number: '01', category: 'LIVE TRADING', title: 'ETH Trading View', 
@@ -15,7 +16,7 @@ const destinations = [
     description: 'Compare key Ethereum ETF metrics in one place', icon: FiFileText },
   { id: 'top-exchanges', number: '05', category: 'GLOBAL MARKETS', title: 'Crypto Exchanges', 
     description: 'See leading exchanges ranked by reported trading volume', icon: FiGlobe },
-];
+].map((destination, index) => ({ ...destination, ...etfSectionLinks[index] }));
 
 function EthereumArtwork() {
   return (
@@ -43,6 +44,20 @@ export default function EtfSectionChooser() {
   const [isOpen, setIsOpen] = useState(true);
   const [isNavOpen, setIsNavOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('');
+
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (!etfSectionLinks.some((link) => link.id === id)) return;
+    const frame = window.requestAnimationFrame(() => {
+      setIsOpen(false);
+      const target = document.getElementById(id);
+      if (target) {
+        window.scrollTo({ top: Math.max(0, target.getBoundingClientRect().top + window.scrollY - 88), behavior: 'auto' });
+        setActiveSection(id);
+      }
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, []);
 
   useEffect(() => {
     if (!isOpen) return undefined;

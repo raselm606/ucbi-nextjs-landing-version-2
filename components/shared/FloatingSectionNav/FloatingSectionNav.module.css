@@ -1,0 +1,12 @@
+.nav nav {
+  max-height: calc(100dvh - 100px);
+  overflow-y: auto;
+}
+
+.nav nav a {
+  text-decoration: none;
+}
+
+:global(body.modal-open) .nav {
+  display: none;
+}

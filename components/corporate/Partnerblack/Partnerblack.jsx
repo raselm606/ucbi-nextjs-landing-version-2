@@ -8,7 +8,7 @@ const partners = [
   { name: "COINBASE", image: "/images/corporate/partners_black/coinbase.png", href: "https://www.coinbase.com/wallet" },
   { name: "KRAKEN", image: "/images/corporate/partners_black/kraken.png", href: "https://www.kraken.com/" },
   { name: "ETHERSCAN", image: "/images/corporate/partners_black/erc.png", href: "https://etherscan.io/token/0xb42b35deca033a23401a1a89007a39343a510d0a" },
-  { name: "ARKHAM", image: "/images/corporate/partners_black/akhram.png", href: "https://intel.arkm.com/" },
+  { name: "ARKHAM", image: "/images/corporate/partners_black/akhram.png", href: "https://arkm.com/explorer/token/bsc/0xc888Dca9448D04F045Df801F5369348cDF67fb18" },
   { name: "GITHUB", image: "/images/corporate/partners_black/github.png", href: "https://github.com/UCBI-Blockchain-Banking" },
   { name: "BLOCKCHAIN", image: "/images/corporate/partners_black/blockchain.png", href: "https://blockchain.com/" },
   { name: "TRUST WALLET", image: "/images/corporate/partners_black/trust.png", href: "https://trustwallet.com/" },

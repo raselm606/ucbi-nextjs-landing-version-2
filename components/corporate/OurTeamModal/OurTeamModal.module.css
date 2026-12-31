@@ -58,3 +58,14 @@
   .profileCopy { padding-top: 0; }
   .role { min-height: 0; }
 }
+
+.modal .intro .introContent h2 {
+  font-size: clamp(16px, 1.65vw, 24px) !important;
+  line-height: 1.2;
+  white-space: nowrap;
+  letter-spacing: -.035em;
+}
+.modal .intro .introContent h2 em { display: inline; }
+@media (max-width: 700px) {
+  .modal .intro .introContent h2 { font-size: 22px !important; }
+}
